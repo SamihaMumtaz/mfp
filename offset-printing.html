@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offset Printing — Maqsood Faisal Printing Press</title>
+
+    <!-- Font Awesome & Tailwind CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="bg-white text-[#0A0C12] overflow-x-hidden min-h-screen font-sans relative flex flex-col">
+
+    <!-- BACKGROUNDS -->
+    <div class="bg-morph fixed inset-0 -z-50"></div>
+    <div class="glow fixed rounded-full -z-40 pointer-events-none glow-1"></div>
+    <div class="glow fixed rounded-full -z-40 pointer-events-none glow-2"></div>
+    <canvas id="particle-canvas" class="fixed inset-0 -z-30 pointer-events-none opacity-45"></canvas>
+
+    <!-- HEADER PLACEHOLDER (loaded via JS) -->
+    <div id="header-placeholder" class="contents"></div>
+
+    <!-- ═══════════════ HERO SECTION (OFFSET PRINTING) ═══════════════ -->
+    <section id="hero-offset"
+        class="fade-in-section relative z-10 w-full overflow-hidden flex items-center py-20 md:py-28 lg:py-32 min-h-[70vh]">
+        <!-- Background Video -->
+        <div class="absolute inset-0 -z-10 bg-[#050806]">
+            <video autoplay muted playsinline loop preload="auto" poster="images/offset-printing.jpg"
+                class="absolute inset-0 w-full h-full object-cover opacity-60">
+                <source src="videos/offset-printing-factory.mp4" type="video/mp4">
+            </video>
+
+            <div class="absolute inset-0 bg-gradient-to-b from-[#050806]/50 via-[#050806]/10 to-[#050806]/60"></div>
+
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#46B77B]/10 blur-[150px] rounded-full mix-blend-screen pointer-events-none">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full px-4 md:px-8 lg:px-12 relative z-10">
+            <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+                <div
+                    class="inline-flex items-center gap-2 py-1.5 px-5 rounded-full text-[0.65rem] md:text-xs font-bold tracking-widest uppercase text-[#46B77B] bg-[#46B77B]/10 border border-[#46B77B]/30 mb-6 md:mb-8 backdrop-blur-md">
+                    <i class="fas fa-print"></i> Premium Offset Printing
+                </div>
+
+                <h1
+                    class="font-black leading-[1.15] tracking-tight text-white mb-6 md:mb-8 w-full drop-shadow-md text-[1.8rem] sm:text-[2.5rem] md:text-[3.2rem] lg:text-[3.8rem]">
+                    <span class="block">Precision Printing</span>
+                    <span
+                        class="block text-transparent bg-clip-text bg-gradient-to-r from-[#46B77B] to-[#61CE70] mt-1 pb-1 min-h-[1.2em]">
+                        <span id="offsetTypedText"></span>
+                        <span class="inline-block w-1 h-[0.8em] bg-[#61CE70] ml-1 animate-pulse"></span>
+                    </span>
+                    <span id="typedText" style="visibility: hidden; position: absolute; pointer-events: none;"></span>
+                </h1>
+
+                <p
+                    class="text-sm sm:text-base md:text-[1.05rem] leading-relaxed md:leading-loose text-gray-200 mb-10 md:mb-12 max-w-4xl transition-opacity duration-300 drop-shadow-md">
+                    Welcome to Maqsood Faisal Printing Press, where the art of Offset Printing meets the versatility of
+                    Folding Cartons. Our Offset Printing and Folding Cartons services are crafted to elevate your
+                    brand’s visual identity, ensuring that your products make a lasting impression on your audience.
+                    Whether it’s brochures, magazines, or intricate folding cartons, we bring your vision to life with
+                    precision and vibrancy.
+                </p>
+
+                <div class="flex flex-row justify-center items-center gap-3 w-full max-w-[450px] mx-auto">
+                    <a href="#contact"
+                        class="flex-1 flex items-center justify-center gap-2 py-3.5 px-4 md:px-6 rounded-xl font-bold text-xs md:text-sm text-white bg-[#46B77B] hover:bg-[#3ca56b] hover:-translate-y-1 hover:shadow-[0_10px_20px_-10px_rgba(70,183,123,0.5)] transition-all group whitespace-nowrap">
+                        Get a Quote
+                        <i
+                            class="fas fa-arrow-right text-[0.9em] shrink-0 transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                    <button type="button"
+                        class="flex-1 flex items-center justify-center gap-2 py-3.5 px-4 md:px-6 rounded-xl font-bold text-xs md:text-sm text-white bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 hover:border-white/40 hover:-translate-y-1 transition-all group whitespace-nowrap cursor-default">
+                        Explore Details
+                        <i
+                            class="fas fa-chevron-right text-[0.9em] shrink-0 transition-transform group-hover:translate-y-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ WHY CHOOSE US (INTERACTIVE TABS) ═══════════════ -->
+    <section id="why-choose-us"
+        class="fade-in-section relative z-10 py-16 md:py-24 bg-[#FAFBF9] border-t border-gray-200/50 overflow-hidden font-sans">
+        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
+            <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[#46B77B]/5 blur-[120px] rounded-full"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-10 md:mb-16">
+                <div
+                    class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/20 mb-5 backdrop-blur-md">
+                    <span class="text-[0.65rem] font-bold tracking-[0.2em] uppercase text-[#46B77B]">Why Choose
+                        Us</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl md:text-5xl font-black text-[#0A0C12] leading-[1.1] tracking-tight">
+                    Why Choose Our <br class="hidden sm:block">
+                    <span class="relative inline-block text-[#46B77B] mt-1.5 sm:mt-2">
+                        Offset Printing?
+                        <svg class="absolute -bottom-2.5 md:-bottom-3.5 left-0 w-full" height="7" viewBox="0 0 200 10"
+                            preserveAspectRatio="none" fill="none">
+                            <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </h2>
+            </div>
+
+            <div
+                class="bg-white border border-gray-100 rounded-2xl md:rounded-[2rem] shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] overflow-hidden flex flex-row items-stretch min-h-[auto] md:min-h-[400px]">
+                <div class="w-[35%] md:w-[40%] border-r border-gray-100 flex flex-col bg-white">
+                    <button onclick="openTab('tab1')" id="btn-tab1"
+                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 border-b border-gray-100 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        <div
+                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-palette text-[0.65rem] md:text-base"></i>
+                        </div>
+                        <span
+                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Unmatched
+                            Print Quality</span>
+                    </button>
+                    <button onclick="openTab('tab2')" id="btn-tab2"
+                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 border-b border-gray-100 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        <div
+                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-box-open text-[0.65rem] md:text-base"></i>
+                        </div>
+                        <span
+                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Versatile
+                            Folding Cartons</span>
+                    </button>
+                    <button onclick="openTab('tab3')" id="btn-tab3"
+                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 border-b border-gray-100 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        <div
+                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-magic text-[0.65rem] md:text-base"></i>
+                        </div>
+                        <span
+                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Customization
+                            Beyond Limits</span>
+                    </button>
+                    <button onclick="openTab('tab4')" id="btn-tab4"
+                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5 border-b-0">
+                        <div
+                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-hand-holding-usd text-[0.65rem] md:text-base"></i>
+                        </div>
+                        <span
+                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Cost-Effective
+                            Solutions</span>
+                    </button>
+                </div>
+
+                <div class="w-[65%] md:w-[60%] bg-[#FAFBF9] relative flex flex-col justify-center">
+                    <div class="absolute inset-0 opacity-[0.03]"
+                        style="background-image: radial-gradient(#46B77B 1px, transparent 1px); background-size: 20px 20px;">
+                    </div>
+                    <div
+                        class="relative z-10 m-3 md:m-8 bg-white backdrop-blur-md p-4 md:p-8 rounded-xl md:rounded-2xl border border-gray-100 shadow-sm h-auto self-center w-full">
+                        <div id="tab1" class="tab-content block">
+                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Unmatched Print
+                                Quality</h3>
+                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">Offset
+                                printing is renowned for its exceptional print quality, producing sharp and vibrant
+                                images. Our state-of-the-art offset printing technology ensures that your marketing
+                                materials, packaging, and promotional items stand out with unmatched clarity and color
+                                accuracy.</p>
+                        </div>
+                        <div id="tab2" class="tab-content hidden">
+                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Versatile Folding
+                                Cartons</h3>
+                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">
+                                Elevate your product presentation with our Folding Cartons. Customizable in design and
+                                structure, these cartons offer a unique blend of aesthetics and functionality. Whether
+                                it's for retail packaging or product displays, our folding cartons provide an ideal
+                                solution for diverse industries.</p>
+                        </div>
+                        <div id="tab3" class="tab-content hidden">
+                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Customization Beyond
+                                Limits</h3>
+                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">Offset
+                                printing allows for extensive customization. From paper types and finishes to special
+                                inks and coatings, we offer a wide range of options to tailor your prints exactly to
+                                your brand’s specifications. Folding cartons can be uniquely designed to fit your
+                                product dimensions and branding requirements.</p>
+                        </div>
+                        <div id="tab4" class="tab-content hidden">
+                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Cost-Effective
+                                Solutions</h3>
+                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">
+                                Benefit from the cost-effectiveness of offset printing for high-volume projects. With
+                                efficient production processes and minimal waste, offset printing offers a
+                                budget-friendly option without compromising on quality.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ INDUSTRIES WE SERVE (ALL SCREENS 1-ROW) ═══════════════ -->
+    <section id="industries"
+        class="fade-in-section relative z-10 py-12 md:py-16 min-[991px]:py-24 bg-[#050806] overflow-hidden border-b border-white/5 font-sans">
+        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[#46B77B]/10 blur-[150px] rounded-full mix-blend-screen">
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto px-1 sm:px-4 md:px-6 min-[991px]:px-8 lg:px-12 relative z-10 flex flex-col items-center">
+            <div
+                class="inline-flex items-center gap-1.5 md:gap-2 py-1 md:py-2 px-2 md:px-6 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/30 mb-6 md:mb-16 backdrop-blur-md">
+                <span
+                    class="text-[0.55rem] md:text-xs font-bold tracking-[0.1em] md:tracking-[0.25em] uppercase text-[#61CE70]">Industries
+                    We Serve</span>
+            </div>
+
+            <div
+                class="flex flex-row flex-nowrap items-start justify-between w-full gap-1 sm:gap-2 md:gap-4 min-[991px]:gap-8 lg:gap-12">
+                <div class="group flex flex-col items-center text-center cursor-default flex-1">
+                    <div
+                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-[#46B77B]/50 group-hover:bg-[#46B77B]/10 group-hover:scale-110 transition-all duration-500 relative">
+                        <i
+                            class="fas fa-store text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-[#61CE70] transition-colors relative z-10"></i>
+                    </div>
+                    <h3
+                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
+                        Retail</h3>
+                </div>
+                <div class="group flex flex-col items-center text-center cursor-default flex-1">
+                    <div
+                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-amber-400/50 group-hover:bg-amber-400/10 group-hover:scale-110 transition-all duration-500 relative">
+                        <i
+                            class="fas fa-utensils text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-amber-400 transition-colors relative z-10"></i>
+                    </div>
+                    <h3
+                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
+                        Food & Beverage</h3>
+                </div>
+                <div class="group flex flex-col items-center text-center cursor-default flex-1">
+                    <div
+                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-blue-400/50 group-hover:bg-blue-400/10 group-hover:scale-110 transition-all duration-500 relative">
+                        <i
+                            class="fas fa-pills text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-blue-400 transition-colors relative z-10"></i>
+                    </div>
+                    <h3
+                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
+                        Pharmaceuticals</h3>
+                </div>
+                <div class="group flex flex-col items-center text-center cursor-default flex-1">
+                    <div
+                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-purple-400/50 group-hover:bg-purple-400/10 group-hover:scale-110 transition-all duration-500 relative">
+                        <i
+                            class="fas fa-spa text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-purple-400 transition-colors relative z-10"></i>
+                    </div>
+                    <h3
+                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
+                        Cosmetic & Beauty</h3>
+                </div>
+                <div class="group flex flex-col items-center text-center cursor-default flex-1">
+                    <div
+                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-[#46B77B]/50 group-hover:bg-[#46B77B]/10 group-hover:scale-110 transition-all duration-500 relative">
+                        <i
+                            class="fas fa-ellipsis-h text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-[#61CE70] transition-colors relative z-10"></i>
+                    </div>
+                    <h3
+                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
+                        And more...</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ ADVANCED IMAGE SHOWCASE SECTION (8 IMAGES) ═══════════════ -->
+    <section id="showcase"
+        class="fade-in-section relative z-10 py-16 md:py-24 bg-transparent overflow-hidden border-t border-black/5">
+
+        <!-- Text Area -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10 text-center mb-10 md:mb-14">
+            <div
+                class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/20 mb-4 backdrop-blur-md">
+                <i class="fas fa-sparkles text-[#46B77B] text-xs"></i>
+                <span class="text-[0.65rem] font-bold tracking-[0.2em] uppercase text-[#46B77B]">Our Portfolio</span>
+            </div>
+
+            <!-- Heading with Matching Underline (Updated) -->
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-black text-[#0A0C12] leading-[1.1] tracking-tight mb-4">
+                Excellence in Every
+                <span class="relative inline-block text-[#46B77B] mt-1.5 sm:mt-2">
+                    Tube.
+                    <svg class="absolute -bottom-2.5 md:-bottom-3.5 left-0 w-full" height="7" viewBox="0 0 200 10"
+                        preserveAspectRatio="none" fill="none">
+                        <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                    </svg>
+                </span>
+            </h2>
+            <p class="text-gray-500 text-sm md:text-base max-w-2xl mx-auto">Take a look at some of our recent tube
+                packaging projects that helped brands stand out.</p>
+        </div>
+
+        <!-- Marquee Slider -->
+        <div class="relative w-full overflow-hidden group/slider">
+
+            <!-- Track -->
+            <div
+                class="flex w-max animate-marquee-infinite group-hover/slider:[animation-play-state:paused] gap-5 md:gap-8 px-4 md:px-8 py-6">
+
+                <!-- Image 1 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-1.png" alt="Tube Showcase"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 2 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-2.png" alt="Cosmetic Tubes"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 3 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-3.png" alt="Pharma Tubes"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 4 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-4.png" alt="Custom Tubes"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 5 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-5.png" alt="ABL Tubes"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 6 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-6.png" alt="PBL Tubes"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 7 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-7.png" alt="Laminated Tubes"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+                <!-- Image 8 -->
+                <div
+                    class="shrink-0 w-[280px] sm:w-[320px] lg:w-[380px] aspect-[4/3] rounded-2xl overflow-hidden group relative cursor-pointer bg-white/40 backdrop-blur-md border border-white/60 transition-all duration-500">
+                    <img src="images/offset-8.png" alt="Tube Packaging"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- View All Images Button -->
+        <div class="text-center mt-8">
+            <button type="button" id="galleryOpen"
+                class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-[#46B77B] text-white font-bold hover:bg-[#3ca56b] transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-[#46B77B]/20">
+                View All Images
+                <i class="fas fa-images"></i>
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- ═══════════════ NEED FOR SOME HELP (PREMIUM SPLIT DARK) ═══════════════ -->
+    <section id="help"
+        class="fade-in-section relative z-10 py-12 md:py-32 bg-[#050806] overflow-hidden border-b border-white/5 font-sans">
+        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
+            <div
+                class="absolute top-0 left-0 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-[#46B77B]/10 blur-[100px] md:blur-[150px] rounded-full mix-blend-screen">
+            </div>
+            <div
+                class="absolute bottom-0 right-0 w-[250px] md:w-[400px] h-[250px] md:h-[400px] bg-[#61CE70]/5 blur-[80px] md:blur-[120px] rounded-full mix-blend-screen">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 relative z-10">
+            <!-- 991px par row layout -->
+            <div class="flex flex-col min-[991px]:flex-row items-center justify-between gap-10 min-[991px]:gap-16">
+
+                <!-- Image Column -->
+                <div
+                    class="w-full min-[991px]:w-1/2 relative slide-in-left order-2 min-[991px]:order-1 mt-10 min-[991px]:mt-0">
+                    <div class="relative w-full max-w-[280px] sm:max-w-sm min-[991px]:max-w-lg mx-auto">
+                        <!-- Decorative borders -->
+                        <div
+                            class="absolute -top-3 -left-3 md:-top-4 md:-left-4 w-16 md:w-24 h-16 md:h-24 border-t-2 border-l-2 border-[#46B77B]/40 rounded-tl-2xl md:rounded-tl-3xl z-0">
+                        </div>
+                        <div
+                            class="absolute -bottom-3 -right-3 md:-bottom-4 md:-right-4 w-16 md:w-24 h-16 md:h-24 border-b-2 border-r-2 border-[#46B77B]/40 rounded-br-2xl md:rounded-br-3xl z-0">
+                        </div>
+
+                        <div
+                            class="relative z-10 rounded-2xl md:rounded-3xl overflow-hidden aspect-[4/5] shadow-2xl bg-white/5 border border-white/10 group">
+                            <img src="images/help-section.jpg" alt="Need Help"
+                                class="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-110">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-[#050806] via-[#050806]/20 to-transparent opacity-80 pointer-events-none">
+                            </div>
+                        </div>
+
+                        <!-- 24/7 Support Badge -->
+                        <div
+                            class="absolute -bottom-4 -right-2 sm:-right-4 md:-bottom-6 md:-right-6 z-20 bg-[#0A0F0D] border border-[#46B77B]/30 p-3 md:p-4 rounded-xl md:rounded-2xl shadow-xl flex items-center gap-3 md:gap-4">
+                            <div
+                                class="w-9 h-9 md:w-12 md:h-12 rounded-lg md:rounded-xl bg-[#46B77B]/20 flex items-center justify-center">
+                                <i class="fas fa-headset text-base md:text-xl text-[#61CE70]"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg md:text-2xl font-black text-white leading-none">24/7</p>
+                                <p
+                                    class="text-[0.5rem] md:text-[0.6rem] font-bold text-gray-400 uppercase tracking-widest mt-1">
+                                    Support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Column -->
+                <div
+                    class="w-full min-[991px]:w-1/2 order-1 min-[991px]:order-2 slide-in-right flex flex-col items-center min-[991px]:items-start text-center min-[991px]:text-left">
+
+                    <!-- Badge -->
+                    <div
+                        class="inline-flex items-center gap-2 py-1 md:py-1.5 px-3 md:px-4 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/30 mb-4 md:mb-6 backdrop-blur-md">
+                        <i class="fas fa-headset text-[#61CE70] text-xs md:text-base"></i>
+                        <span
+                            class="text-[0.55rem] md:text-[0.65rem] font-bold tracking-[0.2em] uppercase text-[#61CE70]">Get
+                            In Touch</span>
+                    </div>
+
+                    <!-- Heading (Ek Line Mein) -->
+                    <!-- Yahan <br> hata diya hai aur whitespace-nowrap lagaya hai taake text wrap na ho -->
+                    <h2
+                        class="text-[1.4rem] min-[375px]:text-2xl sm:text-3xl md:text-4xl min-[991px]:text-5xl xl:text-6xl font-black text-white leading-[1.15] tracking-tight mb-4 md:mb-5 text-center min-[991px]:text-left whitespace-nowrap">
+                        Let's Talk
+                        <span
+                            class="relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-[#46B77B] to-[#61CE70]">
+                            Business.
+                            <!-- Green Underline -->
+                            <svg class="absolute -bottom-1 md:-bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
+                                preserveAspectRatio="none" fill="none">
+                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <p
+                        class="text-gray-400 text-[11px] sm:text-xs md:text-sm min-[991px]:text-base leading-relaxed mb-6 md:mb-10 max-w-md mx-auto min-[991px]:mx-0">
+                        Book your order now or get a free consultation with our printing experts to bring your vision to
+                        life.
+                    </p>
+
+                    <!-- Contact Info List -->
+                    <div class="flex flex-col gap-4 md:gap-6 relative w-full">
+                        <!-- Phone (UAN) -->
+                        <div class="group relative flex flex-row items-center gap-3 md:gap-5 cursor-default">
+                            <div
+                                class="w-10 h-10 md:w-14 md:h-14 rounded-xl md:rounded-2xl bg-white/[0.03] border border-white/10 flex items-center justify-center shrink-0 group-hover:border-[#46B77B] group-hover:bg-[#46B77B] transition-all duration-300 z-10">
+                                <i
+                                    class="fas fa-phone-alt text-sm md:text-lg text-gray-400 group-hover:text-white transition-colors"></i>
+                            </div>
+                            <div
+                                class="flex-1 pb-3 md:pb-4 border-b border-white/5 group-hover:border-[#46B77B]/30 transition-colors text-left">
+                                <h4
+                                    class="text-gray-400 text-[0.6rem] md:text-xs font-bold uppercase tracking-wider mb-0.5 md:mb-1 group-hover:text-[#61CE70] transition-colors">
+                                    Phone (UAN)</h4>
+                                <a href="tel:+92111333301"
+                                    class="text-white text-sm sm:text-base md:text-lg font-black hover:text-[#61CE70] transition-colors">+92
+                                    111 333 301</a>
+                            </div>
+                        </div>
+
+                        <!-- Landline -->
+                        <div class="group relative flex flex-row items-center gap-3 md:gap-5 cursor-default">
+                            <div
+                                class="w-10 h-10 md:w-14 md:h-14 rounded-xl md:rounded-2xl bg-white/[0.03] border border-white/10 flex items-center justify-center shrink-0 group-hover:border-[#46B77B] group-hover:bg-[#46B77B] transition-all duration-300 z-10">
+                                <i
+                                    class="fas fa-phone text-sm md:text-lg text-gray-400 group-hover:text-white transition-colors"></i>
+                            </div>
+                            <div
+                                class="flex-1 pb-3 md:pb-4 border-b border-white/5 group-hover:border-[#46B77B]/30 transition-colors text-left">
+                                <h4
+                                    class="text-gray-400 text-[0.6rem] md:text-xs font-bold uppercase tracking-wider mb-0.5 md:mb-1 group-hover:text-[#61CE70] transition-colors">
+                                    Landline</h4>
+                                <a href="tel:+924235402021"
+                                    class="text-white text-sm sm:text-base md:text-lg font-black hover:text-[#61CE70] transition-colors">+92
+                                    42 3540 2021-22</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="group relative flex flex-row items-center gap-3 md:gap-5 cursor-default">
+                            <div
+                                class="w-10 h-10 md:w-14 md:h-14 rounded-xl md:rounded-2xl bg-white/[0.03] border border-white/10 flex items-center justify-center shrink-0 group-hover:border-[#46B77B] group-hover:bg-[#46B77B] transition-all duration-300 z-10">
+                                <i
+                                    class="fas fa-envelope text-sm md:text-lg text-gray-400 group-hover:text-white transition-colors"></i>
+                            </div>
+                            <div
+                                class="flex-1 pb-3 md:pb-4 border-b border-white/5 group-hover:border-[#46B77B]/30 transition-colors text-left">
+                                <h4
+                                    class="text-gray-400 text-[0.6rem] md:text-xs font-bold uppercase tracking-wider mb-0.5 md:mb-1 group-hover:text-[#61CE70] transition-colors">
+                                    Email Address</h4>
+                                <a href="mailto:info@maqsoodfaisal.com"
+                                    class="text-white text-xs sm:text-sm md:text-lg font-black hover:text-[#61CE70] transition-colors break-all">info@maqsoodfaisal.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ OUR PROCESS (COLUMN + DARK ACTIVE STATE) ═══════════════ -->
+    <section id="process" class="fade-in-section relative z-10 py-20 md:py-32 bg-transparent overflow-hidden font-sans">
+        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
+            <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-[#46B77B]/5 blur-[120px] rounded-full"></div>
+            <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#61CE70]/5 blur-[120px] rounded-full"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 md:px-8 lg:px-12 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12 md:mb-20">
+                <div
+                    class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/20 mb-5 backdrop-blur-md">
+                    <span class="text-[0.65rem] font-bold tracking-[0.2em] uppercase text-[#46B77B]">How We Work</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black text-[#0A0C12] leading-[1.1] tracking-tight">
+                    Our Process &
+                    <span class="relative inline-block text-[#46B77B] mt-1.5 sm:mt-2">
+                        Partnership.
+                        <svg class="absolute -bottom-2.5 md:-bottom-3.5 left-0 w-full" height="7" viewBox="0 0 200 10"
+                            preserveAspectRatio="none" fill="none">
+                            <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col w-full gap-4 md:gap-6">
+                <div id="process-card-1"
+                    class="reveal-card group cursor-pointer transition-all duration-500 rounded-2xl md:rounded-3xl border border-gray-200/80 bg-white/60 backdrop-blur-md overflow-hidden">
+                    <div class="flex flex-row items-center justify-between gap-4 p-6 md:p-8"
+                        onclick="toggleProcessReveal('reveal-1', 'process-card-1')">
+                        <h3
+                            class="text-xl md:text-3xl font-black text-[#0A0C12] transition-colors duration-500 card-title">
+                            Our Process</h3>
+                        <div
+                            class="w-10 h-10 md:w-12 md:h-12 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition-all duration-500 card-icon">
+                            <i class="fas fa-plus text-gray-500 transition-colors duration-500"></i>
+                        </div>
+                    </div>
+                    <div id="reveal-1" class="hidden px-6 md:px-8 pb-6 md:pb-8">
+                        <p
+                            class="text-gray-500 text-sm md:text-base leading-relaxed md:leading-loose transition-colors duration-500 card-text">
+                            Beginning with a thorough understanding of your brand and objectives, our offset printing
+                            and folding cartons process involves collaboration and customization. We leverage
+                            cutting-edge technology to ensure that each print and carton meets the highest standards of
+                            quality, precision, and visual appeal.
+                        </p>
+                    </div>
+                </div>
+
+                <div id="process-card-2"
+                    class="reveal-card group cursor-pointer transition-all duration-500 rounded-2xl md:rounded-3xl border border-gray-200/80 bg-white/60 backdrop-blur-md overflow-hidden">
+                    <div class="flex flex-row items-center justify-between gap-4 p-6 md:p-8"
+                        onclick="toggleProcessReveal('reveal-2', 'process-card-2')">
+                        <h3
+                            class="text-xl md:text-3xl font-black text-[#0A0C12] transition-colors duration-500 card-title">
+                            Partner with Us</h3>
+                        <div
+                            class="w-10 h-10 md:w-12 md:h-12 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition-all duration-500 card-icon">
+                            <i class="fas fa-plus text-gray-500 transition-colors duration-500"></i>
+                        </div>
+                    </div>
+                    <div id="reveal-2" class="hidden px-6 md:px-8 pb-6 md:pb-8">
+                        <p
+                            class="text-gray-500 text-sm md:text-base leading-relaxed md:leading-loose transition-colors duration-500 card-text">
+                            Whether you’re launching a new product, designing promotional materials, or seeking
+                            packaging solutions, Maqsood Faisal Printing Press is your trusted partner. Experience the
+                            blend of precision and customization with our offset printing and folding cartons services.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FREE CONSULTATION — FULL BACKGROUND IMAGE DESIGN ═══════════════ -->
+    <section id="free-consultation" class="fade-in-section relative z-10 overflow-hidden font-sans">
+        <div class="absolute inset-0 -z-10">
+            <img src="images/consultation.jpg" alt="Free Consultation Background"
+                class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-[#050806]/75"></div>
+            <div class="absolute inset-0 bg-gradient-to-br from-[#46B77B]/15 via-transparent to-[#0A0F0D]/80"></div>
+            <div class="absolute inset-0 opacity-[0.06]"
+                style="background-image: radial-gradient(#61CE70 1px, transparent 1px); background-size: 24px 24px;">
+            </div>
+            <div class="absolute -top-24 -left-24 w-[400px] h-[400px] bg-[#46B77B]/20 blur-[130px] rounded-full"></div>
+            <div class="absolute -bottom-24 -right-24 w-[350px] h-[350px] bg-[#61CE70]/15 blur-[120px] rounded-full">
+            </div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 md:py-28 relative z-10 text-center">
+            <div
+                class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-white/10 border border-white/20 mb-6 backdrop-blur-md">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#61CE70] opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-[#61CE70]"></span>
+                </span>
+                <span class="text-[0.6rem] sm:text-[0.65rem] font-bold tracking-[0.2em] uppercase text-[#61CE70]">Free
+                    Consultation</span>
+            </div>
+
+            <h2
+                class="text-[1.35rem] min-[375px]:text-[1.65rem] sm:text-4xl md:text-5xl lg:text-[3.6rem] font-black text-white leading-[1.15] tracking-tight mb-5 sm:mb-6">
+                Get A Free<br>
+                <span class="whitespace-nowrap inline-block mt-1.5 sm:mt-2">
+                    <span
+                        class="relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-[#46B77B] via-[#61CE70] to-[#46B77B]">
+                        Consultation
+                        <!-- SVG Underline -->
+                        <svg class="absolute -bottom-2.5 md:-bottom-3.5 left-0 w-full" height="7" viewBox="0 0 200 10"
+                            preserveAspectRatio="none" fill="none">
+                            <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                    <span class="text-white/90">With Us</span>
+                </span>
+            </h2>
+
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-8 sm:mb-10">
+                Ready to bring your brand to life through precision printing and captivating folding cartons?
+                Contact us today to discuss how we can tailor our services to meet your unique printing and packaging
+                needs.
+            </p>
+
+            <div
+                class="flex flex-row items-center justify-center gap-3 sm:gap-4 mb-6 sm:mb-8 w-full max-w-[500px] mx-auto">
+                <a href="#contact"
+                    class="group h-[48px] sm:h-[56px] px-4 sm:px-7 flex items-center justify-center gap-1.5 sm:gap-2.5 rounded-xl font-bold text-[0.75rem] sm:text-sm text-[#0A0F0D] bg-[#61CE70] hover:bg-[#46B77B] shadow-[0_10px_30px_-10px_rgba(97,206,112,0.6)] transition-all duration-300 hover:-translate-y-1 whitespace-nowrap">
+                    <i class="fas fa-paper-plane text-[0.8em] sm:text-sm"></i>
+                    <span>Contact Us Now</span>
+                    <i
+                        class="fas fa-arrow-right text-[0.7em] sm:text-xs transition-transform group-hover:translate-x-1 hidden xs:inline-block"></i>
+                </a>
+
+                <a href="tel:+92111333301"
+                    class="group h-[48px] sm:h-[56px] px-3 sm:px-5 flex items-center justify-center gap-2 rounded-xl font-bold text-white bg-white/[0.08] border border-white/20 hover:border-[#46B77B]/60 hover:bg-white/[0.12] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 whitespace-nowrap">
+                    <i
+                        class="fas fa-phone-alt text-[#61CE70] text-[0.85em] sm:text-sm group-hover:rotate-12 transition-transform"></i>
+                    <span class="text-white font-black text-[0.75rem] sm:text-sm tracking-wide">+92 111 333 301</span>
+                </a>
+            </div>
+
+            <div
+                class="flex flex-row items-center justify-center gap-3 sm:gap-6 text-[0.55rem] sm:text-xs text-gray-400">
+                <span class="flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                    <i class="fas fa-check text-[#61CE70] text-[0.6em] sm:text-[0.6rem]"></i> Free consultation
+                </span>
+                <span class="flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                    <i class="fas fa-check text-[#61CE70] text-[0.6em] sm:text-[0.6rem]"></i> Expert advice
+                </span>
+                <span class="flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                    <i class="fas fa-check text-[#61CE70] text-[0.6em] sm:text-[0.6rem]"></i> No obligation
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER PLACEHOLDER (loaded via JS) -->
+    <div id="footer-placeholder"></div>
+
+    <!-- BACK TO TOP PLACEHOLDER (loaded via JS) -->
+    <div id="back-to-top-placeholder"></div>
+
+
+    <!-- PREMIUM FULL-SCREEN GALLERY MODAL -->
+    <div id="galleryModal"
+        class="hidden fixed inset-0 z-[99999] bg-[#050806]/85 backdrop-blur-md p-3 sm:p-5 md:p-8 items-center justify-center">
+
+        <div id="galleryPanel"
+            class="relative flex flex-col w-full max-w-7xl max-h-[92vh] bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden border border-white/20">
+
+            <!-- Gallery Header -->
+            <div class="relative shrink-0 px-5 sm:px-8 py-5 md:py-7 border-b border-gray-100 bg-white">
+
+                <div class="flex items-start justify-between gap-4 pr-12">
+
+                    <div>
+                        <span
+                            class="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#46B77B] mb-2">
+                            <i class="fas fa-images"></i>
+                            Our Portfolio
+                        </span>
+
+                        <h2 class="text-xl sm:text-2xl md:text-3xl font-black text-[#0A0C12]">
+                            Offset Printing Gallery
+                        </h2>
+
+                        <p class="text-gray-500 text-xs sm:text-sm mt-2">
+                            Explore our collection of printing projects.
+                        </p>
+                    </div>
+
+                    <div
+                        class="hidden sm:flex items-center gap-2 text-xs font-semibold text-gray-500 bg-gray-50 border border-gray-100 rounded-full px-4 py-2">
+                        <i class="fas fa-layer-group text-[#46B77B]"></i>
+                        <span id="galleryTotal">37 Projects</span>
+                    </div>
+                </div>
+
+                <!-- Close Button -->
+                <button type="button" id="galleryClose" aria-label="Close gallery"
+                    class="absolute top-4 right-4 sm:top-6 sm:right-7 w-10 h-10 rounded-full bg-gray-100 hover:bg-red-50 text-gray-600 hover:text-red-500 flex items-center justify-center transition-all duration-300 hover:rotate-90">
+                    <i class="fas fa-times text-lg"></i>
+                </button>
+
+            </div>
+
+            <!-- Gallery Content -->
+            <div class="flex-1 overflow-y-auto overscroll-contain p-4 sm:p-6 md:p-8 bg-[#FAFBF9]">
+
+                <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+                </div>
+
+                <!-- Empty / Loading Message -->
+                <p id="galleryMessage" class="hidden text-center text-sm text-gray-500 py-10">
+                    Loading gallery...
+                </p>
+
+            </div>
+
+            <!-- Gallery Footer / Pagination -->
+            <div class="shrink-0 border-t border-gray-100 bg-white px-4 sm:px-8 py-4">
+
+                <div class="flex items-center justify-between gap-3">
+
+                    <button id="galleryPrev" type="button"
+                        class="inline-flex items-center gap-2 px-3 sm:px-5 py-3 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold text-xs sm:text-sm transition-all disabled:opacity-40 disabled:cursor-not-allowed">
+                        <i class="fas fa-arrow-left"></i>
+                        <span class="hidden sm:inline">Previous</span>
+                    </button>
+
+                    <div class="text-center">
+                        <p id="galleryCount" class="text-xs sm:text-sm font-black text-[#0A0C12]">
+                            Page 1 of 4
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-400 mt-1">
+                            Browse our projects
+                        </p>
+                    </div>
+
+                    <button id="galleryNext" type="button"
+                        class="inline-flex items-center gap-2 px-3 sm:px-5 py-3 rounded-xl bg-[#46B77B] hover:bg-[#3ca56b] text-white font-bold text-xs sm:text-sm transition-all disabled:opacity-40 disabled:cursor-not-allowed">
+                        <span class="hidden sm:inline">Next</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FULL IMAGE LIGHTBOX -->
+    <div id="imageLightbox"
+        class="hidden fixed inset-0 z-[100000] bg-black/95 backdrop-blur-sm items-center justify-center p-4">
+
+        <!-- Close Button -->
+        <button id="lightboxClose"
+            class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+
+        <!-- Previous -->
+        <button id="lightboxPrev"
+            class="absolute left-3 sm:left-7 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <!-- Image Area -->
+        <div class="flex flex-col items-center justify-center w-full h-full gap-4">
+
+            <img id="lightboxImage" src="" alt="Full size project image"
+                class="max-w-[90vw] max-h-[78vh] object-contain rounded-lg shadow-2xl">
+
+            <div class="text-center">
+                <h3 id="lightboxTitle" class="text-white font-bold text-base sm:text-lg"></h3>
+                <p id="lightboxNumber" class="text-gray-400 text-xs mt-1"></p>
+            </div>
+
+        </div>
+
+        <!-- Next -->
+        <button id="lightboxNext"
+            class="absolute right-3 sm:right-7 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <!-- Components Loader -->
+    <script src="js/components-loader.js"></script>
+    <!-- JS File -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
