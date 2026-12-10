@@ -768,12 +768,41 @@ document.addEventListener("DOMContentLoaded", function () {
                 if (entry.isIntersecting) entry.target.classList.add('content-active');
                 else entry.target.classList.remove('content-active');
             }
+                        // ============================================================
+            // COMPANY PROFILE - NEW SECTIONS ANIMATIONS
+            // ============================================================
+            
+            // 1. Divisions Section
+            if (entry.target.id === 'divisions') {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+                else entry.target.classList.remove('active');
+            }
+
+            // 2. Legacy Section
+            if (entry.target.id === 'legacy') {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+                else entry.target.classList.remove('active');
+            }
+
+            // 3. Bottom Info Section
+            if (entry.target.id === 'info-bottom') {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+                else entry.target.classList.remove('active');
+            }
+
+            // 4. Universal Reveal Classes (Cards, Images, etc.)
+            if (entry.target.classList.contains('reveal-up') || 
+                entry.target.classList.contains('reveal-left') || 
+                entry.target.classList.contains('reveal-right')) {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+                else entry.target.classList.remove('active');
+            }
             
         });
     }, observerOptions);
 
     // Sab sections observe karein
-    document.querySelectorAll('.fade-in-section, .hero-section, #about, #video-section, #quality, #clients, #contact, #story-hero, #journey, #story-milestones, #story-mission, #story-values, #story-ceo, #mgmt-hero, #mgmt-chairman, #mgmt-ceo, #mgmt-team, #profile-hero, #overview, #profile-leadership, #profile-corporate, #hero-offset, #why-choose-us, #industries, #showcase, #help, #process, #free-consultation, #tube-sizes, #quality-hero, #certified-section, #quality-gallery, #quality-pillars, #quality-cta, #contact-hero, #contact-cards, #contact-form-section, #contact-cta, #privacy-hero, #privacy-content, #terms-hero, #terms-content').forEach(section => {
+    document.querySelectorAll('.fade-in-section, .hero-section, #about, #video-section, #quality, #clients, #contact, #story-hero, #journey, #story-milestones, #story-mission, #story-values, #story-ceo, #mgmt-hero, #mgmt-chairman, #mgmt-ceo, #mgmt-team, #profile-hero, #overview, #profile-leadership, #profile-corporate, #hero-offset, #why-choose-us, #industries, #showcase, #help, #process, #free-consultation, #tube-sizes, #quality-hero, #certified-section, #quality-gallery, #quality-pillars, #quality-cta, #contact-hero, #contact-cards, #contact-form-section, #contact-cta, #privacy-hero, #privacy-content, #terms-hero, #terms-content, #divisions, #legacy, #info-bottom, .reveal-up, .reveal-left, .reveal-right').forEach(section => {
         scrollObserver.observe(section);
     });
 });
