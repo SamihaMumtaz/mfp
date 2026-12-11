@@ -36,44 +36,85 @@
     <!-- HEADER PLACEHOLDER -->
     <div id="header-placeholder" class="contents"></div>
 
-    <!-- HERO SECTION (Unchanged) -->
-    <section id="profile-hero"
-        class="relative w-full h-auto md:h-[65vh] overflow-hidden flex items-center border-b border-gray-200/50 py-20 md:py-0">
-        <div class="absolute inset-0 -z-10">
-            <img src="images/company-profile-hero.jpg" alt="Company Profile"
-                class="w-full h-full object-cover object-center">
-            <div class="absolute inset-0 bg-gradient-to-r from-[#0A0C12]/95 via-[#0A0C12]/80 to-transparent"></div>
-        </div>
+    <!-- ═══════════════ HERO SECTION ═══════════════ -->
 
-        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10 w-full">
-            <div class="reveal-left max-w-2xl">
-                <div class="flex items-center gap-3 mb-4 md:mb-6">
-                    <span class="h-px w-10 bg-[#46B77B]"></span>
-                    <span class="text-[0.65rem] font-bold tracking-[0.3em] uppercase text-[#46B77B]">Corporate
-                        Profile</span>
+    <section id="profile-hero"
+        class="relative w-full overflow-hidden flex items-center bg-[#FAFBF9] border-b border-gray-200/50 min-h-[560px] sm:min-h-[600px] md:min-h-0 md:h-[65vh] lg:h-[68vh] xl:h-[70vh]">
+
+        <!-- BACKGROUND LAYOUT -->
+        <div class="absolute inset-0 z-0 overflow-hidden">
+
+            <!-- Desktop: Left empty space -->
+            <div class="hidden md:block absolute inset-y-0 left-0 w-[40%] bg-[#FAFBF9]"></div>
+
+            <!-- Desktop: Right image box -->
+            <div class="hidden md:block absolute inset-y-0 right-0 w-[60%]">
+                <div class="absolute inset-0 bg-[#FAFBF9]"></div>
+
+                <!-- Image -->
+                <div class="absolute inset-0 w-full h-full -skew-x-12 origin-bottom-right shadow-[-15px_0_30px_rgba(0,0,0,0.15)] overflow-hidden"
+                    style="margin-left: 12%;">
+                    <img src="images/company-profile-hero.jpg" alt="Offset Printing Press"
+                        class="w-full h-full object-cover object-center skew-x-12 scale-110 opacity-85"
+                        style="margin-left: -12%;">
                 </div>
 
+                <div class="absolute top-0 bottom-0 left-0 w-[10px] bg-[#46B77B] -skew-x-12 origin-bottom-right z-10 shadow-[-5px_0_15px_rgba(70,183,123,0.4)]"
+                    style="margin-left: 12%;"></div>
+            </div>
+
+            <!-- Mobile Image Container -->
+            <div id="mobile-image-container" class="hidden md:block absolute inset-0">
+                <!-- Mobile pe background me nahi dikhega -->
+            </div>
+        </div>
+
+        <!-- CONTENT CONTAINER -->
+        <div id="hero-content-wrapper"
+            class="max-w-7xl mx-auto px-5 sm:px-6 md:px-12 w-full relative z-20 py-16 sm:py-20 md:py-0">
+
+            <!-- Text area -->
+            <div id="text-content-box"
+                class="reveal-left w-full md:w-[40%] md:bg-transparent p-2 sm:p-7 md:p-0 rounded-2xl md:rounded-none">
+
+                <!-- HEADING -->
                 <h1
-                    class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-black text-white mb-4 drop-shadow-lg leading-[1.15] whitespace-nowrap">
-                    Profile of the
-                    <span class="relative inline-block text-[#46B77B]">
-                        Company
-                        <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
-                            preserveAspectRatio="none" fill="none">
-                            <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
-                        </svg>
-                    </span>
+                    class="text-[1.15rem] xs:text-[1.35rem] sm:text-2xl md:text-[1.8rem] lg:text-[2.4rem] xl:text-[2.8rem] font-black text-[#0A0C12] leading-[1.35] md:leading-[1.25] mb-2 md:mb-3 whitespace-nowrap tracking-tight">
+                    Built on Legacy. Driven by
                 </h1>
 
-                <p class="text-gray-300 text-sm md:text-lg font-medium tracking-wide mb-8 mt-6">Creating A Better
-                    Tomorrow</p>
+                <!-- Line 2 -->
+                <h2
+                    class="text-[2.2rem] xs:text-[2.5rem] sm:text-4xl md:text-[2.8rem] lg:text-[3.4rem] xl:text-[4rem] font-black text-[#46B77B] leading-[1.1] mb-6 sm:mb-8 relative inline-block tracking-tight pb-4">
+                    Innovation.
+                    <svg class="absolute -bottom-1 sm:-bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
+                        preserveAspectRatio="none" fill="none">
+                        <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                    </svg>
+                </h2>
 
+                <!-- Description -->
+                <p
+                    class="text-gray-700 text-[0.85rem] xs:text-sm md:text-base leading-[1.75] md:leading-[1.85] mb-7 sm:mb-8 max-w-[95%] font-medium">
+                    An integrated printing and packaging company delivering reliable, high-quality solutions from
+                    Lahore, Pakistan.
+                </p>
+
+                <!-- CTA -->
                 <a href="#overview"
-                    class="inline-flex items-center gap-2 px-5 py-2.5 md:px-6 md:py-3 bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs md:text-sm font-bold rounded-lg hover:bg-white hover:text-[#0A0C12] transition-all duration-300 group">
-                    Explore Details <i class="fas fa-arrow-down transition-transform group-hover:translate-y-1"></i>
+                    class="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 bg-[#0A0C12] text-white text-[0.75rem] sm:text-sm font-bold rounded-sm hover:bg-[#46B77B] transition-all duration-300 group shadow-lg shadow-[#0A0C12]/20">
+                    About Us
+                    <i class="fas fa-arrow-right text-[0.7rem] transition-transform group-hover:translate-x-1"></i>
                 </a>
             </div>
         </div>
+
+        <!-- NEE CHE WALI IMAGE (Sirf Mobile ke liye) -->
+        <div class="md:hidden w-full h-[280px] mt-8 relative z-10" style="margin-top: 0;">
+            <img src="images/company-profile-hero.jpg" alt="Offset Printing Press"
+                class="w-full h-full object-cover object-center opacity-90">
+        </div>
+
     </section>
 
     <!-- ═══════════════ WHO WE ARE SECTION ═══════════════ -->
@@ -136,148 +177,166 @@
             <!-- md (768px) par 2 columns, aur min-[991px] par 3 columns -->
             <div class="grid grid-cols-1 md:grid-cols-2 min-[991px]:grid-cols-3 gap-6 md:gap-8">
 
-                <!-- Division 1: Printing -->
-                <div
-                    class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-gray-100 flex flex-col reveal-up delay-100">
+                <!-- Division 1: Printing (Clickable Link) -->
+                <a href="offset-printing.html"
+                    class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-gray-100 flex flex-col reveal-up delay-100 block">
                     <div class="h-48 overflow-hidden bg-gray-200">
                         <img src="images/printing.jpeg" alt="Printing"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold text-[#0A0C12] mb-3">Printing</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed flex-grow">High-quality offset printing
+                        <h3 class="text-xl font-bold text-[#0A0C12] mb-3 group-hover:text-[#46B77B] transition-colors">Printing</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed flex-grow mb-4">High-quality offset printing
                             solutions for a wide range of commercial and packaging needs.</p>
+                        
+                        <!-- Arrow Icon -->
+                        <div class="mt-auto flex items-center gap-2 text-sm font-semibold text-[#46B77B]">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Division 2: Packaging -->
-                <div
-                    class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-gray-100 flex flex-col reveal-up delay-200">
+                <!-- Division 2: Packaging (Clickable Link) -->
+                <a href="flexible-packaging.html"
+                    class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-gray-100 flex flex-col reveal-up delay-200 block">
                     <div class="h-48 overflow-hidden bg-gray-200">
                         <img src="images/packaging.jpeg" alt="Packaging"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold text-[#0A0C12] mb-3">Packaging</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed flex-grow">Functional and brand-ready packaging,
+                        <h3 class="text-xl font-bold text-[#0A0C12] mb-3 group-hover:text-[#46B77B] transition-colors">Packaging</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed flex-grow mb-4">Functional and brand-ready packaging,
                             including cartons and consumer packaging solutions.</p>
+                        
+                        <!-- Arrow Icon -->
+                        <div class="mt-auto flex items-center gap-2 text-sm font-semibold text-[#46B77B]">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </div>
                     </div>
-                </div>
+                </a>
 
-                <!-- Division 3: Plastics -->
-                <div
-                    class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-gray-100 flex flex-col reveal-up delay-300">
+                <!-- Division 3: Plastics (Clickable Link) -->
+                <a href="plastic-packaging.html"
+                    class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-gray-100 flex flex-col reveal-up delay-300 block">
                     <div class="h-48 overflow-hidden bg-gray-200">
                         <img src="images/plastics.jpeg" alt="Plastics"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold text-[#0A0C12] mb-3">Plastics</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed flex-grow">Plastic injection molding and PET
+                        <h3 class="text-xl font-bold text-[#0A0C12] mb-3 group-hover:text-[#46B77B] transition-colors">Plastics</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed flex-grow mb-4">Plastic injection molding and PET
                             bottle manufacturing for multiple applications.</p>
+                        
+                        <!-- Arrow Icon -->
+                        <div class="mt-auto flex items-center gap-2 text-sm font-semibold text-[#46B77B]">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </div>
                     </div>
-                </div>
+                </a>
 
             </div>
         </div>
     </section>
 
     <!-- ═══════════════ OUR LEGACY SECTION ═══════════════ -->
-    <section id="legacy" class="relative z-10 w-full overflow-hidden flex flex-col md:flex-row bg-white">
-        <!-- Left Text Content -->
-        <div class="w-full md:w-1/2 p-10 md:p-16 lg:p-24 flex flex-col justify-center reveal-left">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-[#0A0C12] mb-2 whitespace-nowrap">
-                Our <span class="relative inline-block text-[#46B77B]">
-                    Legacy
-                    <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
-                        preserveAspectRatio="none" fill="none">
-                        <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
-                    </svg>
-                </span>
-            </h2>
+<section id="legacy" class="relative z-10 w-full overflow-hidden flex flex-col md:flex-row bg-white">
 
-            <p class="text-gray-600 text-sm md:text-base leading-[1.85]">
-                We honor the vision and values of our late founder, Haji Maqsood Ahmed, whose entrepreneurial spirit,
-                integrity and commitment to quality laid the foundation of MFP. His legacy continues to guide our
-                purpose, culture and long-term outlook.
-            </p>
+    <!-- Left Text Content -->
+    <div class="w-full md:w-1/2 p-10 md:p-16 lg:p-24 flex flex-col justify-center reveal-left z-20 relative bg-white">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-[#0A0C12] mb-4 whitespace-nowrap">
+            Our <span class="relative inline-block text-[#46B77B]">
+                Legacy
+                <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
+                    preserveAspectRatio="none" fill="none">
+                    <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                </svg>
+            </span>
+        </h2>
+
+        <p class="text-gray-600 text-sm md:text-base leading-[1.85]">
+            We honor the vision and values of our late founder, Haji Maqsood Ahmed, whose entrepreneurial spirit,
+            integrity and commitment to quality laid the foundation of MFP. His legacy continues to guide our
+            purpose, culture and long-term outlook.
+        </p>
+    </div>
+
+    <!-- Right Image with Perfect Diagonal Cut (Matching Hero) -->
+    <div class="w-full md:w-1/2 h-[300px] md:h-auto relative overflow-hidden bg-white">
+        
+        <!-- Skewed Image Container -->
+        <div class="absolute inset-0 w-full h-full transform -skew-x-12 origin-bottom-right shadow-[-15px_0_30px_rgba(0,0,0,0.15)] overflow-hidden md:block hidden" style="margin-left: 12%;">
+             <!-- Image deskewed to stay straight inside the skewed box -->
+             <img src="images/legacy-bottles.jpeg" alt="Our Legacy" 
+                  class="w-full h-full object-cover object-center transform skew-x-12 scale-110" 
+                  style="margin-left: -12%;">
         </div>
 
-        <!-- Right Image -->
-        <div class="w-full md:w-1/2 h-[300px] md:h-auto reveal-right bg-gray-100">
-            <!-- Agar image load na ho toh background gray rahega aur alt text dikhega -->
-            <img src="images/legacy-bottles.jpeg" alt="Our Legacy" class="w-full h-full object-cover">
-        </div>
-    </section>
+        <!-- Theme Green Diagonal Line (Perfectly aligned with the edge) -->
+        <div class="hidden md:block absolute top-0 bottom-0 left-0 w-[10px] bg-[#46B77B] transform -skew-x-12 origin-bottom-right z-10 shadow-[-5px_0_15px_rgba(70,183,123,0.4)]" style="margin-left: 12%;"></div>
+
+        <!-- Mobile Fallback Image (No skew, simple flat image) -->
+        <img src="images/legacy-bottles.jpeg" alt="Our Legacy" class="w-full h-full object-cover object-center md:hidden">
+    </div>
+</section>
 
     <!-- ═══════════════ BOTTOM INFO SECTION (Quality & Corporate) ═══════════════ -->
-    <section id="info-bottom"
-        class="relative z-10 w-full py-12 md:py-20 bg-transparent border-t border-gray-200/50 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
+<section id="info-bottom"
+    class="relative z-10 w-full py-12 md:py-20 bg-transparent border-t border-gray-200/50 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12">
+        
+        <!-- Center Vertical Line (Only on Desktop/Tablet) -->
+        <div class="hidden md:block absolute top-12 bottom-12 left-1/2 w-px bg-[#46B77B]/40 transform -translate-x-1/2"></div>
 
-                <!-- Quality & Sustainability -->
-                <div class="reveal-up">
-                    <h3 class="text-2xl md:text-3xl font-black text-[#0A0C12] mb-6">
-                        Quality & <span class="relative inline-block text-[#46B77B]">
-                            Sustainability
-                            <svg class="absolute -bottom-1 left-0 w-full" height="7" viewBox="0 0 200 10"
-                                preserveAspectRatio="none" fill="none">
-                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3"
-                                    stroke-linecap="round" />
-                            </svg>
-                        </span>
-                    </h3>
-                    <p class="text-gray-600 text-sm md:text-base leading-[1.85]">
-                        We are committed to consistent quality, food safety and responsible manufacturing. Our systems
-                        are aligned with ISO 9001:2015 and FSSC 22000, reflecting our focus on operational excellence,
-                        product safety and a more sustainable future.
-                    </p>
-                </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 relative">
 
-                <!-- Corporate Information -->
-                <div class="reveal-up delay-100">
-                    <h3 class="text-2xl md:text-3xl font-black text-[#0A0C12] mb-6">
-                        Corporate <span class="relative inline-block text-[#46B77B]">
-                            Information
-                            <svg class="absolute -bottom-1 left-0 w-full" height="7" viewBox="0 0 200 10"
-                                preserveAspectRatio="none" fill="none">
-                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3"
-                                    stroke-linecap="round" />
-                            </svg>
-                        </span>
-                    </h3>
-
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-3">
-                            <div
-                                class="w-8 h-8 rounded bg-gray-200/50 flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fas fa-building text-gray-600 text-sm"></i>
-                            </div>
-                            <span class="text-gray-600 text-sm md:text-base font-medium">SMC-Pvt. Ltd.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div
-                                class="w-8 h-8 rounded bg-gray-200/50 flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fas fa-map-marker-alt text-gray-600 text-sm"></i>
-                            </div>
-                            <span class="text-gray-600 text-sm md:text-base font-medium">18-Km Ferozepur Road, Lahore,
-                                Pakistan</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div
-                                class="w-8 h-8 rounded bg-gray-200/50 flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fas fa-envelope text-gray-600 text-sm"></i>
-                            </div>
-                            <a href="mailto:info@mfp.com.pk"
-                                class="text-gray-600 text-sm md:text-base font-medium hover:text-[#46B77B] transition-colors">info@mfp.com.pk</a>
-                        </li>
-                    </ul>
-                </div>
-
+            <!-- Quality & Sustainability -->
+            <div class="reveal-up pr-0 md:pr-10">
+                <h3 class="text-2xl md:text-3xl font-black text-[#0A0C12] mb-6 leading-tight">
+                    Quality & <span class="text-[#46B77B]">Sustainability</span>
+                </h3>
+                
+                <p class="text-gray-600 text-sm md:text-base leading-[1.85]">
+                    We are committed to consistent quality, food safety and responsible manufacturing. Our systems
+                    are aligned with ISO 9001:2015 and FSSC 22000, reflecting our focus on operational excellence,
+                    product safety and a more sustainable future.
+                </p>
             </div>
+
+            <!-- Corporate Information -->
+            <div class="reveal-up delay-100 pl-0 md:pl-10">
+                <h3 class="text-2xl md:text-3xl font-black text-[#0A0C12] mb-6 leading-tight">
+                    Corporate <span class="text-[#46B77B]">Information</span>
+                </h3>
+
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded bg-gray-100 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fas fa-building text-gray-600 text-sm"></i>
+                        </div>
+                        <span class="text-gray-600 text-sm md:text-base font-medium">SMC-Pvt. Ltd.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded bg-gray-100 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fas fa-map-marker-alt text-gray-600 text-sm"></i>
+                        </div>
+                        <span class="text-gray-600 text-sm md:text-base font-medium">18-Km Ferozepur Road, Lahore, Pakistan</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded bg-gray-100 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fas fa-envelope text-gray-600 text-sm"></i>
+                        </div>
+                        <a href="mailto:info@mfp.com.pk"
+                            class="text-gray-600 text-sm md:text-base font-medium hover:text-[#46B77B] transition-colors">info@mfp.com.pk</a>
+                    </li>
+                </ul>
+            </div>
+
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- FOOTER PLACEHOLDER -->
     <div id="footer-placeholder"></div>

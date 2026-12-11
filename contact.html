@@ -36,39 +36,80 @@
     <!-- HEADER PLACEHOLDER -->
     <div id="header-placeholder" class="contents"></div>
 
-    <!-- ═══════════════ HERO SECTION ═══════════════ -->
-    <section id="contact-hero" class="relative w-full py-24 md:py-32 lg:py-0 lg:h-[60vh] min-h-[450px] overflow-hidden flex items-center border-b border-gray-200/50">
-        
-        <div class="absolute inset-0 -z-10 bg-[#050806]">
-            <img src="images/about-maqsood-faisal.jpg" alt="Contact Maqsood Faisal Printing Press"
-                class="w-full h-full object-cover object-center opacity-40">
-            <div class="absolute inset-0 bg-gradient-to-r from-[#050806]/95 via-[#050806]/85 to-[#050806]/30 lg:to-transparent"></div>
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] md:w-[800px] h-[400px] md:h-[800px] bg-[#46B77B]/10 blur-[120px] md:blur-[150px] rounded-full mix-blend-screen pointer-events-none"></div>
-        </div>
+    <!-- ═══════════════ HERO SECTION (MATCHING COMPANY PAGE) ═══════════════ -->
+    
+    <section id="contact-hero"
+        class="relative w-full overflow-hidden flex items-center bg-[#FAFBF9] border-b border-gray-200/50 min-h-[560px] sm:min-h-[600px] md:min-h-0 md:h-[65vh] lg:h-[68vh] xl:h-[70vh]">
 
-        <div class="max-w-7xl mx-auto px-5 sm:px-6 md:px-8 lg:px-12 relative z-10 w-full">
-            <div class="reveal-left max-w-3xl">
-                <div class="flex items-center gap-3 mb-4 md:mb-6">
-                    <span class="h-px w-8 md:w-10 bg-[#46B77B]"></span>
-                    <span class="text-[0.65rem] md:text-xs font-bold tracking-[0.2em] md:tracking-[0.3em] uppercase text-[#46B77B]">Get in Touch</span>
+        <!-- BACKGROUND LAYOUT (Desktop Only) -->
+        <div class="absolute inset-0 z-0 overflow-hidden hidden md:block">
+
+            <!-- Desktop: Left empty space -->
+            <div class="absolute inset-y-0 left-0 w-[40%] bg-[#FAFBF9]"></div>
+
+            <!-- Desktop: Right image box -->
+            <div class="absolute inset-y-0 right-0 w-[60%]">
+                <div class="absolute inset-0 bg-[#FAFBF9]"></div>
+
+                <!-- Image -->
+                <div class="absolute inset-0 w-full h-full -skew-x-12 origin-bottom-right shadow-[-15px_0_30px_rgba(0,0,0,0.15)] overflow-hidden"
+                    style="margin-left: 12%;">
+                    <img src="images/about-maqsood-faisal.jpg" alt="Contact Maqsood Faisal Printing Press"
+                        class="w-full h-full object-cover object-center skew-x-12 scale-110 opacity-85"
+                        style="margin-left: -12%;">
                 </div>
 
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-4 md:mb-5 leading-[1.15] drop-shadow-lg">
+                <!-- Green line -->
+                <div class="absolute top-0 bottom-0 left-0 w-[10px] bg-[#46B77B] -skew-x-12 origin-bottom-right z-10 shadow-[-5px_0_15px_rgba(70,183,123,0.4)]"
+                    style="margin-left: 12%;"></div>
+            </div>
+        </div>
+
+        <!-- CONTENT CONTAINER -->
+        <div id="hero-content-wrapper"
+            class="max-w-7xl mx-auto px-5 sm:px-6 md:px-12 w-full relative z-20 py-16 sm:py-20 md:py-0">
+
+            <!-- Text area -->
+            <div id="text-content-box"
+                class="reveal-left w-full md:w-[40%] md:bg-transparent p-2 sm:p-7 md:p-0 rounded-2xl md:rounded-none">
+
+                <!-- Subtitle / Tag -->
+                <div class="flex items-center gap-3 mb-4 md:mb-5">
+                    <span class="h-px w-8 md:w-10 bg-[#46B77B]"></span>
+                    <span
+                        class="text-[0.65rem] md:text-xs font-bold tracking-[0.2em] md:tracking-[0.3em] uppercase text-[#46B77B]">
+                        GET IN TOUCH
+                    </span>
+                </div>
+
+                <!-- HEADING -->
+                <h1
+                    class="text-[1.6rem] xs:text-[1.8rem] sm:text-2xl md:text-[2rem] lg:text-[2.6rem] xl:text-[3rem] font-black text-[#0A0C12] leading-[1.35] md:leading-[1.25] mb-3 md:mb-4 tracking-tight">
                     Let's Start a
                     <span class="relative inline-block text-[#46B77B]">
                         Conversation
-                        <svg class="absolute -bottom-2 md:-bottom-3 left-0 w-full" height="7" viewBox="0 0 200 10"
+                        <svg class="absolute -bottom-1 sm:-bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
                             preserveAspectRatio="none" fill="none">
                             <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
                         </svg>
                     </span>
                 </h1>
 
-                <p class="text-gray-300 text-sm sm:text-base md:text-lg font-medium tracking-wide mb-8 mt-4 md:mt-6 max-w-xl">
+                <!-- Description -->
+                <p
+                    class="text-gray-700 text-[0.85rem] xs:text-sm md:text-base leading-[1.75] md:leading-[1.85] mb-6 sm:mb-8 max-w-[95%] font-medium">
                     We're here to answer your questions, discuss your project, and provide a quote.
                 </p>
+
             </div>
         </div>
+
+        <!-- MOBILE BOTTOM IMAGE (Text ke baad, sirf mobile ke liye) -->
+        <div id="mobile-bottom-img" class="hidden w-full h-[280px] relative z-10">
+            <img src="images/about-maqsood-faisal.jpg" alt="Contact Maqsood Faisal Printing Press"
+                class="w-full h-full object-cover object-center opacity-90">
+        </div>
+
     </section>
 
     <!-- ═══════════════ CONTACT INFO CARDS ═══════════════ -->
@@ -78,18 +119,23 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 min-[991px]:grid-cols-3 gap-5 md:gap-6 reveal-up">
 
                 <!-- Address Card -->
-                <div class="bg-[#FAFBF9] rounded-2xl p-4 md:p-6 border border-gray-200 hover:border-[#46B77B] hover:shadow-lg transition-all group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-20 h-20 bg-[#46B77B]/5 rounded-bl-full group-hover:bg-[#46B77B]/10 transition-colors"></div>
-                    
+                <div
+                    class="bg-[#FAFBF9] rounded-2xl p-4 md:p-6 border border-gray-200 hover:border-[#46B77B] hover:shadow-lg transition-all group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-20 h-20 bg-[#46B77B]/5 rounded-bl-full group-hover:bg-[#46B77B]/10 transition-colors">
+                    </div>
+
                     <!-- Icon aur Heading ek row mein -->
                     <div class="flex items-center gap-3 mb-3 md:mb-4">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#46B77B] flex items-center justify-center shrink-0 shadow-lg shadow-[#46B77B]/30 group-hover:scale-110 transition-transform">
+                        <div
+                            class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#46B77B] flex items-center justify-center shrink-0 shadow-lg shadow-[#46B77B]/30 group-hover:scale-110 transition-transform">
                             <i class="fas fa-map-marker-alt text-base md:text-xl text-white"></i>
                         </div>
                         <h3 class="font-black text-base md:text-lg text-[#0A0C12] leading-tight">Visit Us</h3>
                     </div>
 
-                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-3">18-Km Ferozepur Road,<br>Lahore, Pakistan</p>
+                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-3">18-Km Ferozepur Road,<br>Lahore,
+                        Pakistan</p>
                     <a href="https://www.google.com/maps/dir/?api=1&destination=Maqsood+Faisal+Printing+Press,+18+Km+Ferozepur+Road,+Lahore,+Pakistan"
                         target="_blank" rel="noopener"
                         class="inline-flex items-center gap-2 text-[#46B77B] text-[0.7rem] md:text-xs font-bold hover:underline">
@@ -98,37 +144,47 @@
                 </div>
 
                 <!-- Phone Card -->
-                <div class="bg-[#FAFBF9] rounded-2xl p-4 md:p-6 border border-gray-200 hover:border-[#46B77B] hover:shadow-lg transition-all group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-20 h-20 bg-[#46B77B]/5 rounded-bl-full group-hover:bg-[#46B77B]/10 transition-colors"></div>
-                    
+                <div
+                    class="bg-[#FAFBF9] rounded-2xl p-4 md:p-6 border border-gray-200 hover:border-[#46B77B] hover:shadow-lg transition-all group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-20 h-20 bg-[#46B77B]/5 rounded-bl-full group-hover:bg-[#46B77B]/10 transition-colors">
+                    </div>
+
                     <!-- Icon aur Heading ek row mein -->
                     <div class="flex items-center gap-3 mb-3 md:mb-4">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#46B77B] flex items-center justify-center shrink-0 shadow-lg shadow-[#46B77B]/30 group-hover:scale-110 transition-transform">
+                        <div
+                            class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#46B77B] flex items-center justify-center shrink-0 shadow-lg shadow-[#46B77B]/30 group-hover:scale-110 transition-transform">
                             <i class="fas fa-phone-alt text-base md:text-xl text-white"></i>
                         </div>
                         <h3 class="font-black text-base md:text-lg text-[#0A0C12] leading-tight">Call Us</h3>
                     </div>
 
                     <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-3">Mon – Sat: 9:00 AM – 6:00 PM</p>
-                    <a href="tel:+92111333301" class="inline-flex items-center gap-2 text-[#46B77B] text-xs md:text-sm font-bold hover:underline">
+                    <a href="tel:+92111333301"
+                        class="inline-flex items-center gap-2 text-[#46B77B] text-xs md:text-sm font-bold hover:underline">
                         +92 111 333 301 <i class="fas fa-arrow-right text-[0.6rem]"></i>
                     </a>
                 </div>
 
                 <!-- Email Card -->
-                <div class="bg-[#FAFBF9] rounded-2xl p-4 md:p-6 border border-gray-200 hover:border-[#46B77B] hover:shadow-lg transition-all group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-20 h-20 bg-[#46B77B]/5 rounded-bl-full group-hover:bg-[#46B77B]/10 transition-colors"></div>
-                    
+                <div
+                    class="bg-[#FAFBF9] rounded-2xl p-4 md:p-6 border border-gray-200 hover:border-[#46B77B] hover:shadow-lg transition-all group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-20 h-20 bg-[#46B77B]/5 rounded-bl-full group-hover:bg-[#46B77B]/10 transition-colors">
+                    </div>
+
                     <!-- Icon aur Heading ek row mein -->
                     <div class="flex items-center gap-3 mb-3 md:mb-4">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#46B77B] flex items-center justify-center shrink-0 shadow-lg shadow-[#46B77B]/30 group-hover:scale-110 transition-transform">
+                        <div
+                            class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#46B77B] flex items-center justify-center shrink-0 shadow-lg shadow-[#46B77B]/30 group-hover:scale-110 transition-transform">
                             <i class="fas fa-envelope text-base md:text-xl text-white"></i>
                         </div>
                         <h3 class="font-black text-base md:text-lg text-[#0A0C12] leading-tight">Email Us</h3>
                     </div>
 
                     <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-3">For inquiries &amp; quotations</p>
-                    <a href="mailto:info@mfp.com.pk" class="inline-flex items-center gap-2 text-[#46B77B] text-xs md:text-sm font-bold hover:underline break-all">
+                    <a href="mailto:info@mfp.com.pk"
+                        class="inline-flex items-center gap-2 text-[#46B77B] text-xs md:text-sm font-bold hover:underline break-all">
                         info@mfp.com.pk <i class="fas fa-arrow-right text-[0.6rem]"></i>
                     </a>
                 </div>
@@ -147,7 +203,8 @@
                 <div class="min-[991px]:col-span-7 reveal-left">
                     <div class="flex items-center gap-3 mb-4 md:mb-5">
                         <span class="h-px w-10 bg-[#46B77B]"></span>
-                        <span class="text-[0.65rem] md:text-xs font-bold tracking-[0.3em] uppercase text-[#46B77B]">Send a Message</span>
+                        <span class="text-[0.65rem] md:text-xs font-bold tracking-[0.3em] uppercase text-[#46B77B]">Send
+                            a Message</span>
                     </div>
 
                     <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-[#0A0C12] leading-[1.15] mb-4">
@@ -156,18 +213,22 @@
                             Quote
                             <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
                                 preserveAspectRatio="none" fill="none">
-                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3"
+                                    stroke-linecap="round" />
                             </svg>
                         </span>
                     </h2>
                     <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-8">
-                        Fill out the form below and our team will get back to you within one working day. For urgent inquiries, please call us directly.
+                        Fill out the form below and our team will get back to you within one working day. For urgent
+                        inquiries, please call us directly.
                     </p>
 
-                    <form class="bg-white rounded-[2rem] p-6 md:p-8 border border-gray-200 shadow-sm flex flex-col gap-5">
+                    <form
+                        class="bg-white rounded-[2rem] p-6 md:p-8 border border-gray-200 shadow-sm flex flex-col gap-5">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
-                                <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Full Name <span class="text-[#46B77B]">*</span></label>
+                                <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Full Name <span
+                                        class="text-[#46B77B]">*</span></label>
                                 <input type="text" placeholder="Your name" required
                                     class="w-full bg-[#FAFBF9] border border-gray-200 rounded-md px-3 py-3 text-sm text-[#0A0C12] placeholder-gray-400 focus:outline-none focus:border-[#46B77B] focus:ring-1 focus:ring-[#46B77B] transition-all">
                             </div>
@@ -180,7 +241,8 @@
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
-                                <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Email <span class="text-[#46B77B]">*</span></label>
+                                <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Email <span
+                                        class="text-[#46B77B]">*</span></label>
                                 <input type="email" placeholder="you@company.com" required
                                     class="w-full bg-[#FAFBF9] border border-gray-200 rounded-md px-3 py-3 text-sm text-[#0A0C12] placeholder-gray-400 focus:outline-none focus:border-[#46B77B] focus:ring-1 focus:ring-[#46B77B] transition-all">
                             </div>
@@ -193,7 +255,8 @@
 
                         <div>
                             <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Service of Interest</label>
-                            <select class="w-full bg-[#FAFBF9] border border-gray-200 rounded-md px-3 py-3 text-sm text-[#0A0C12] focus:outline-none focus:border-[#46B77B] focus:ring-1 focus:ring-[#46B77B] transition-all">
+                            <select
+                                class="w-full bg-[#FAFBF9] border border-gray-200 rounded-md px-3 py-3 text-sm text-[#0A0C12] focus:outline-none focus:border-[#46B77B] focus:ring-1 focus:ring-[#46B77B] transition-all">
                                 <option value="">Select a service</option>
                                 <option>Offset Printing</option>
                                 <option>Roll to Roll Labels</option>
@@ -206,14 +269,17 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Message <span class="text-[#46B77B]">*</span></label>
-                            <textarea placeholder="Tell us about your project, quantities, and timeline..." required rows="4"
+                            <label class="block text-xs font-bold text-[#0A0C12] mb-1.5">Message <span
+                                    class="text-[#46B77B]">*</span></label>
+                            <textarea placeholder="Tell us about your project, quantities, and timeline..." required
+                                rows="4"
                                 class="w-full bg-[#FAFBF9] border border-gray-200 rounded-md px-3 py-3 text-sm text-[#0A0C12] placeholder-gray-400 focus:outline-none focus:border-[#46B77B] focus:ring-1 focus:ring-[#46B77B] transition-all resize-none"></textarea>
                         </div>
 
                         <button type="submit"
                             class="self-start inline-flex items-center gap-2 px-6 py-3 bg-[#46B77B] text-white text-sm font-bold rounded-md hover:bg-[#3ca56b] transition-colors shadow-lg shadow-[#46B77B]/30 group">
-                            Send Message <i class="fas fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                            Send Message <i
+                                class="fas fa-arrow-right transition-transform group-hover:translate-x-1"></i>
                         </button>
                     </form>
                 </div>
@@ -223,21 +289,26 @@
                     <!-- Yahan min-[991px]:sticky laga diya hai taake 991px par bhi map scroll ke sath stick rahe -->
                     <div class="min-[991px]:sticky min-[991px]:top-24 flex flex-col gap-5">
                         <!-- Map -->
-                        <div class="relative w-full rounded-[2rem] overflow-hidden border border-gray-200 shadow-lg h-72 min-[991px]:h-80">
+                        <div
+                            class="relative w-full rounded-[2rem] overflow-hidden border border-gray-200 shadow-lg h-72 min-[991px]:h-80">
                             <iframe
                                 src="https://www.google.com/maps?q=Maqsood+Faisal+Printing+Press,+18+Km+Ferozepur+Road,+Lahore,+Pakistan&output=embed"
                                 width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade" class="absolute inset-0 w-full h-full grayscale-[20%]">
+                                referrerpolicy="no-referrer-when-downgrade"
+                                class="absolute inset-0 w-full h-full grayscale-[20%]">
                             </iframe>
-                            <div class="absolute top-3 left-3 bg-white px-3 py-2 rounded-lg shadow-md flex items-center gap-2 pointer-events-none border border-gray-100">
+                            <div
+                                class="absolute top-3 left-3 bg-white px-3 py-2 rounded-lg shadow-md flex items-center gap-2 pointer-events-none border border-gray-100">
                                 <i class="fas fa-map-marker-alt text-[#46B77B] text-sm"></i>
-                                <span class="text-xs font-bold text-[#0A0C12] leading-tight">Maqsood Faisal<br>Printing Press</span>
+                                <span class="text-xs font-bold text-[#0A0C12] leading-tight">Maqsood Faisal<br>Printing
+                                    Press</span>
                             </div>
                         </div>
 
                         <!-- Working Hours -->
                         <div class="bg-[#0A0C12] rounded-[2rem] p-6 md:p-8 relative overflow-hidden">
-                            <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#46B77B]/20 rounded-full blur-2xl"></div>
+                            <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#46B77B]/20 rounded-full blur-2xl">
+                            </div>
                             <div class="relative z-10">
                                 <div class="flex items-center gap-3 mb-5">
                                     <div class="w-10 h-10 rounded-xl bg-[#46B77B]/20 flex items-center justify-center">
@@ -274,7 +345,8 @@
                                     class="w-10 h-10 rounded-full bg-[#FAFBF9] border border-gray-200 flex items-center justify-center text-gray-500 hover:bg-[#46B77B] hover:text-white hover:border-[#46B77B] transition-all">
                                     <i class="fab fa-instagram"></i>
                                 </a>
-                                <a href="https://www.linkedin.com/company/maqsoodfaisalprintingpress/?viewAsMember=true" aria-label="LinkedIn"
+                                <a href="https://www.linkedin.com/company/maqsoodfaisalprintingpress/?viewAsMember=true"
+                                    aria-label="LinkedIn"
                                     class="w-10 h-10 rounded-full bg-[#FAFBF9] border border-gray-200 flex items-center justify-center text-gray-500 hover:bg-[#46B77B] hover:text-white hover:border-[#46B77B] transition-all">
                                     <i class="fab fa-linkedin-in"></i>
                                 </a>
@@ -292,10 +364,15 @@
     </section>
 
     <!-- ═══════════════ CTA SECTION ═══════════════ -->
-    <section id="contact-cta" class="relative z-10 w-full py-14 md:py-20 bg-[#050806] overflow-hidden border-t border-white/10">
+    <section id="contact-cta"
+        class="relative z-10 w-full py-14 md:py-20 bg-[#050806] overflow-hidden border-t border-white/10">
         <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
-            <div class="absolute top-0 right-0 w-[400px] md:w-[600px] h-[400px] md:h-[600px] bg-[#46B77B]/10 blur-[120px] md:blur-[150px] rounded-full mix-blend-screen"></div>
-            <div class="absolute bottom-0 left-0 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-[#61CE70]/5 blur-[100px] md:blur-[120px] rounded-full mix-blend-screen"></div>
+            <div
+                class="absolute top-0 right-0 w-[400px] md:w-[600px] h-[400px] md:h-[600px] bg-[#46B77B]/10 blur-[120px] md:blur-[150px] rounded-full mix-blend-screen">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-[#61CE70]/5 blur-[100px] md:blur-[120px] rounded-full mix-blend-screen">
+            </div>
         </div>
 
         <div class="max-w-4xl mx-auto px-5 sm:px-6 md:px-8 lg:px-12 relative z-10 text-center reveal-up">
@@ -311,14 +388,16 @@
             </h2>
 
             <p class="text-gray-400 text-sm md:text-base leading-relaxed max-w-2xl mx-auto mb-8">
-                Our team is available during business hours to discuss your packaging requirements and answer any questions.
+                Our team is available during business hours to discuss your packaging requirements and answer any
+                questions.
             </p>
 
             <!-- FIXED: Flex-wrap enabled, whitespace-nowrap added -->
             <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
                 <a href="tel:+92111333301"
                     class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 bg-[#46B77B] text-white text-xs sm:text-sm font-bold rounded-lg hover:bg-[#3ca56b] transition-all shadow-lg shadow-[#46B77B]/30 group w-auto whitespace-nowrap">
-                    <i class="fas fa-phone-alt"></i> Call Now <i class="fas fa-arrow-right transition-transform group-hover:translate-x-1 text-[0.65rem] sm:text-xs"></i>
+                    <i class="fas fa-phone-alt"></i> Call Now <i
+                        class="fas fa-arrow-right transition-transform group-hover:translate-x-1 text-[0.65rem] sm:text-xs"></i>
                 </a>
                 <a href="mailto:info@mfp.com.pk"
                     class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-bold rounded-lg hover:bg-white hover:text-[#0A0C12] transition-all group w-auto whitespace-nowrap">

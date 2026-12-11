@@ -37,38 +37,80 @@
     <!-- HEADER PLACEHOLDER -->
     <div id="header-placeholder" class="contents"></div>
 
-    <!-- ═══════════════ HERO SECTION ═══════════════ -->
-    <section id="mgmt-hero" class="relative w-full h-auto md:h-[50vh] overflow-hidden flex items-center py-20 md:py-0">
-        <div class="absolute inset-0 -z-10">
-            <img src="images/management-hero.jpg" alt="Management Office"
-                class="w-full h-full object-cover object-center">
-            <div class="absolute inset-0 bg-gradient-to-r from-[#0A0C12]/95 via-[#0A0C12]/80 to-transparent"></div>
-        </div>
+    <!-- ═══════════════ HERO SECTION (MATCHING COMPANY PAGE) ═══════════════ -->
 
-        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10 w-full">
-            <div>
-                <div class="flex items-center gap-3 mb-4 md:mb-6">
-                    <span class="h-px w-10 bg-[#46B77B]"></span>
-                    <span class="text-[0.65rem] font-bold tracking-[0.3em] uppercase text-[#46B77B]">Leadership</span>
+    <section id="mgmt-hero"
+        class="relative w-full overflow-hidden flex items-center bg-[#FAFBF9] border-b border-gray-200/50 min-h-[560px] sm:min-h-[600px] md:min-h-0 md:h-[65vh] lg:h-[68vh] xl:h-[70vh]">
+
+        <!-- BACKGROUND LAYOUT (Desktop Only) -->
+        <div class="absolute inset-0 z-0 overflow-hidden hidden md:block">
+
+            <!-- Desktop: Left empty space -->
+            <div class="absolute inset-y-0 left-0 w-[40%] bg-[#FAFBF9]"></div>
+
+            <!-- Desktop: Right image box -->
+            <div class="absolute inset-y-0 right-0 w-[60%]">
+                <div class="absolute inset-0 bg-[#FAFBF9]"></div>
+
+                <!-- Image -->
+                <div class="absolute inset-0 w-full h-full -skew-x-12 origin-bottom-right shadow-[-15px_0_30px_rgba(0,0,0,0.15)] overflow-hidden"
+                    style="margin-left: 12%;">
+                    <img src="images/management-hero.jpg" alt="Management Office"
+                        class="w-full h-full object-cover object-center skew-x-12 scale-110 opacity-85"
+                        style="margin-left: -12%;">
                 </div>
 
+                <!-- Green line -->
+                <div class="absolute top-0 bottom-0 left-0 w-[10px] bg-[#46B77B] -skew-x-12 origin-bottom-right z-10 shadow-[-5px_0_15px_rgba(70,183,123,0.4)]"
+                    style="margin-left: 12%;"></div>
+            </div>
+        </div>
+
+        <!-- CONTENT CONTAINER -->
+        <div id="hero-content-wrapper"
+            class="max-w-7xl mx-auto px-5 sm:px-6 md:px-12 w-full relative z-20 py-16 sm:py-20 md:py-0">
+
+            <!-- Text area -->
+            <div id="text-content-box"
+                class="reveal-left w-full md:w-[40%] md:bg-transparent p-2 sm:p-7 md:p-0 rounded-2xl md:rounded-none">
+
+                <!-- Subtitle / Tag -->
+                <div class="flex items-center gap-3 mb-4 md:mb-5">
+                    <span class="h-px w-8 md:w-10 bg-[#46B77B]"></span>
+                    <span
+                        class="text-[0.65rem] md:text-xs font-bold tracking-[0.2em] md:tracking-[0.3em] uppercase text-[#46B77B]">
+                        LEADERSHIP
+                    </span>
+                </div>
+
+                <!-- HEADING -->
                 <h1
-                    class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black text-white mb-4 drop-shadow-lg leading-[1.1]">
+                    class="text-[1.6rem] xs:text-[1.8rem] sm:text-2xl md:text-[2rem] lg:text-[2.6rem] xl:text-[3rem] font-black text-[#0A0C12] leading-[1.35] md:leading-[1.25] mb-3 md:mb-4 tracking-tight">
                     Our
                     <span class="relative inline-block text-[#46B77B]">
                         Management
-                        <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
+                        <svg class="absolute -bottom-1 sm:-bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
                             preserveAspectRatio="none" fill="none">
                             <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
                         </svg>
                     </span>
                 </h1>
 
-                <p class="text-gray-300 text-sm md:text-lg font-medium tracking-wide mb-8 mt-6">
+                <!-- Description -->
+                <p
+                    class="text-gray-700 text-[0.85rem] xs:text-sm md:text-base leading-[1.75] md:leading-[1.85] mb-6 sm:mb-8 max-w-[95%] font-medium">
                     Leadership • Experience • Continuity
                 </p>
+
             </div>
         </div>
+
+        <!-- MOBILE BOTTOM IMAGE (Text ke baad, sirf mobile ke liye) -->
+        <div id="mobile-bottom-img" class="hidden w-full h-[280px] relative z-10">
+            <img src="images/management-hero.jpg" alt="Management Office"
+                class="w-full h-full object-cover object-center opacity-90">
+        </div>
+
     </section>
 
     <!-- ═══════════════ CHAIRMAN SECTION ═══════════════ -->
