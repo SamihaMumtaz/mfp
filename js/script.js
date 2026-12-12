@@ -316,7 +316,7 @@ function typeInnerPagesEffect() {
         phrase = "& Durable Solutions";
     }
     else if (currentUrl.includes("tissue") || pageTitle.includes("tissue")) {
-        phrase = "& Premium Comfort";
+        phrase = "& Exceptional Quality";
     }
     else if (currentUrl.includes("flexible") || pageTitle.includes("flexible")) {
         phrase = "& Sustainability";

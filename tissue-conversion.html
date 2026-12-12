@@ -31,7 +31,7 @@
 
         <!-- Background Video -->
         <div class="absolute inset-0 -z-10 bg-[#050806]">
-            <video autoplay muted playsinline loop preload="auto" poster="images/tissue-conversion.png"
+            <video autoplay muted playsinline loop preload="auto" poster="images/tissue-conversion-poster.png"
                 class="absolute inset-0 w-full h-full object-cover opacity-60">
                 <source src="videos/tissue-conversion-bluebell.mp4" type="video/mp4">
             </video>
@@ -55,13 +55,14 @@
                 <!-- Heading with Typing Effect (Responsive Font Sizes) -->
                 <h1
                     class="font-black leading-[1.2] sm:leading-[1.15] tracking-tight text-white mb-5 sm:mb-6 md:mb-8 w-full drop-shadow-md text-[1.25rem] min-[375px]:text-[1.5rem] min-[400px]:text-[1.8rem] sm:text-[2.8rem] md:text-[3.2rem] lg:text-[3.8rem]">
-                    <!-- Pehli Line (Mobile par shrink nahi hogi) -->
-                    <span class="block whitespace-nowrap">Softness Into Strength</span>
 
-                    <!-- Doosri Line (Typing Effect) -->
+                    <!-- Pehli Line (Static) -->
+                    <span class="block whitespace-nowrap">Premium Tissues.</span>
+
+                    <!-- Doosri Line (Typing Effect / Green) -->
                     <span
                         class="block text-transparent bg-clip-text bg-gradient-to-r from-[#46B77B] to-[#61CE70] mt-1 sm:mt-2 pb-1 min-h-[1.2em] whitespace-nowrap">
-                        <span id="offsetTypedText"></span>
+                        <span id="offsetTypedText">Exceptional Quality.</span>
                         <!-- Cursor -->
                         <span
                             class="inline-block w-[3px] sm:w-1 h-[0.8em] bg-[#61CE70] ml-1 animate-pulse align-middle"></span>
@@ -71,31 +72,152 @@
                     <span id="typedText" style="visibility: hidden; position: absolute; pointer-events: none;"></span>
                 </h1>
 
-                <!-- Full Description (Responsive Text Size & Padding) -->
+                <!-- Full Description -->
                 <p
                     class="text-[0.85rem] min-[400px]:text-sm sm:text-base md:text-[1.05rem] leading-relaxed md:leading-loose text-gray-300 mb-8 sm:mb-10 md:mb-12 max-w-[95%] sm:max-w-xl md:max-w-4xl mx-auto transition-opacity duration-300 drop-shadow-md">
-                    Welcome to Maqsood Faisal Printing Press, where we specialize in Tissue Conversion – the art of
-                    transforming softness into strength. Our Tissue Conversion services are designed to meet the diverse
-                    needs of both personal and commercial applications. From facial tissues to napkins, we take pride in
-                    delivering tissue products that combine comfort with durability, including our own premium brand,
-                    Bluebell.
+                    Combining premium-quality facial tissue imported directly from Indonesia with professional tissue
+                    conversion and customized packaging solutions.
                 </p>
 
                 <!-- Buttons -->
                 <div class="flex flex-row justify-center items-center gap-2 sm:gap-3 w-full max-w-[450px] mx-auto">
-                    <a href="#contact"
+                    <!-- Pehla Button: Explore Our Products -->
+                    <a href="#products"
                         class="flex-1 flex items-center justify-center gap-1.5 sm:gap-2 py-3 sm:py-3.5 px-2 sm:px-4 md:px-6 rounded-xl font-bold text-[0.7rem] min-[400px]:text-xs md:text-sm text-white bg-[#46B77B] hover:bg-[#3ca56b] hover:-translate-y-1 hover:shadow-[0_10px_20px_-10px_rgba(70,183,123,0.5)] transition-all group whitespace-nowrap">
-                        Get a Quote
+                        Explore Our Products
                         <i
                             class="fas fa-arrow-right text-[0.8em] sm:text-[0.9em] shrink-0 transition-transform group-hover:translate-x-1"></i>
                     </a>
 
-                    <button type="button"
-                        class="flex-1 flex items-center justify-center gap-1.5 sm:gap-2 py-3 sm:py-3.5 px-2 sm:px-4 md:px-6 rounded-xl font-bold text-[0.7rem] min-[400px]:text-xs md:text-sm text-white bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 hover:border-white/40 hover:-translate-y-1 transition-all group whitespace-nowrap cursor-default">
-                        Explore Details
-                        <i
-                            class="fas fa-chevron-right text-[0.8em] sm:text-[0.9em] shrink-0 transition-transform group-hover:translate-y-1"></i>
-                    </button>
+                    <!-- Doosra Button: Request a Quotation -->
+                    <a href="#contact"
+                        class="flex-1 flex items-center justify-center gap-1.5 sm:gap-2 py-3 sm:py-3.5 px-2 sm:px-4 md:px-6 rounded-xl font-bold text-[0.7rem] min-[400px]:text-xs md:text-sm text-white bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 hover:border-white/40 hover:-translate-y-1 transition-all group whitespace-nowrap">
+                        Request a Quotation
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ EXCELLENCE IN TISSUE CONVERSION ═══════════════ -->
+    <section id="excellence"
+        class="relative z-10 w-full py-16 md:py-24 bg-transparent overflow-hidden border-b border-gray-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 min-[991px]:px-12">
+
+            <!-- Grid Layout: 991px par Left Text, Right Cards side-by-side ho jayenge -->
+            <div class="grid grid-cols-1 min-[991px]:grid-cols-12 gap-10 min-[991px]:gap-8 lg:gap-16 items-center">
+
+                <!-- Left Side: Text Content -->
+                <div class="min-[991px]:col-span-5 reveal-left">
+                    <h2
+                        class="text-3xl sm:text-4xl md:text-5xl font-black text-[#0A0C12] leading-[1.1] tracking-tight mb-6">
+                        Excellence in <br class="hidden sm:block">
+                        <span class="relative inline-block text-[#46B77B] mt-2">
+                            Tissue Conversion
+                            <!-- Underline animation class -->
+                            <svg class="absolute -bottom-2 md:-bottom-3 left-0 w-full animate-underline" height="7"
+                                viewBox="0 0 200 10" preserveAspectRatio="none" fill="none">
+                                <path d="M2 7C50 3 100 2 198 6" pathLength="1" stroke="#46B77B" stroke-width="3"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <!-- Paragraphs -->
+                    <div class="space-y-4 text-gray-600 text-sm sm:text-base leading-[1.85]">
+                        <p>
+                            At Maqsood Faisal Printing Press (SMC-Pvt.) Limited, our Tissue Conversion Division
+                            specializes in premium facial tissue products and customized packaging solutions for
+                            business-to-business customers.
+                        </p>
+                        <p>
+                            We source our tissue directly from Indonesia, with a focus on superior softness, hygiene and
+                            consistent quality.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Side: Product Cards -->
+                <!-- 991px par right side 7 columns lega -->
+                <div
+                    class="min-[991px]:col-span-7 grid grid-cols-1 min-[480px]:grid-cols-3 gap-5 sm:gap-4 min-[991px]:gap-4 lg:gap-6">
+
+                    <!-- Card 1: Luxury -->
+                    <div
+                        class="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgba(70,183,123,0.15)] border border-gray-100 transition-all duration-500 hover:-translate-y-2 group flex flex-col h-full overflow-hidden">
+                        <div class="relative w-full h-48 sm:h-36 min-[991px]:h-40 lg:h-48 bg-[#FAFBF9] overflow-hidden">
+                            <img src="images/Luxury-Tissues.jpeg" alt="Luxury Tissues"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out">
+                        </div>
+
+                        <div class="flex flex-col items-center text-center p-4 sm:p-4 min-[991px]:p-4 lg:p-5 flex-grow">
+                            <h3
+                                class="text-base sm:text-base min-[991px]:text-base lg:text-lg font-black text-[#0A0C12] mb-1.5 tracking-tight">
+                                Luxury</h3>
+
+                            <div
+                                class="bg-[#46B77B]/10 text-[#46B77B] text-[9px] sm:text-[9px] min-[991px]:text-[9px] lg:text-[10px] font-extrabold px-2.5 sm:px-2.5 min-[991px]:px-2.5 lg:px-3 py-1 rounded-full uppercase tracking-widest mb-2.5">
+                                300 Pulls
+                            </div>
+
+                            <p
+                                class="text-gray-500 text-xs sm:text-xs min-[991px]:text-xs lg:text-[0.8rem] leading-relaxed px-1">
+                                Designed for premium environments, executive offices and hospitality.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Pop-Up -->
+                    <div
+                        class="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgba(70,183,123,0.15)] border border-gray-100 transition-all duration-500 hover:-translate-y-2 group flex flex-col h-full overflow-hidden">
+                        <div class="relative w-full h-48 sm:h-36 min-[991px]:h-40 lg:h-48 bg-[#FAFBF9] overflow-hidden">
+                            <img src="images/Pop-Up-Tissues.jpeg" alt="Pop-Up Tissues"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out">
+                        </div>
+
+                        <div class="flex flex-col items-center text-center p-4 sm:p-4 min-[991px]:p-4 lg:p-5 flex-grow">
+                            <h3
+                                class="text-base sm:text-base min-[991px]:text-base lg:text-lg font-black text-[#0A0C12] mb-1.5 tracking-tight">
+                                Pop-Up</h3>
+
+                            <div
+                                class="bg-[#46B77B]/10 text-[#46B77B] text-[9px] sm:text-[9px] min-[991px]:text-[9px] lg:text-[10px] font-extrabold px-2.5 sm:px-2.5 min-[991px]:px-2.5 lg:px-3 py-1 rounded-full uppercase tracking-widest mb-2.5">
+                                200 Pulls
+                            </div>
+
+                            <p
+                                class="text-gray-500 text-xs sm:text-xs min-[991px]:text-xs lg:text-[0.8rem] leading-relaxed px-1">
+                                The ideal balance of convenience and quality.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Deluxe -->
+                    <div
+                        class="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgba(70,183,123,0.15)] border border-gray-100 transition-all duration-500 hover:-translate-y-2 group flex flex-col h-full overflow-hidden">
+                        <div class="relative w-full h-48 sm:h-36 min-[991px]:h-40 lg:h-48 bg-[#FAFBF9] overflow-hidden">
+                            <img src="images/Deluxe-Tissues.jpeg" alt="Deluxe Tissues"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out">
+                        </div>
+
+                        <div class="flex flex-col items-center text-center p-4 sm:p-4 min-[991px]:p-4 lg:p-5 flex-grow">
+                            <h3
+                                class="text-base sm:text-base min-[991px]:text-base lg:text-lg font-black text-[#0A0C12] mb-1.5 tracking-tight">
+                                Deluxe</h3>
+
+                            <div
+                                class="bg-[#46B77B]/10 text-[#46B77B] text-[9px] sm:text-[9px] min-[991px]:text-[9px] lg:text-[10px] font-extrabold px-2.5 sm:px-2.5 min-[991px]:px-2.5 lg:px-3 py-1 rounded-full uppercase tracking-widest mb-2.5">
+                                100 Pulls
+                            </div>
+
+                            <p
+                                class="text-gray-500 text-xs sm:text-xs min-[991px]:text-xs lg:text-[0.8rem] leading-relaxed px-1">
+                                Compact, practical and versatile.
+                            </p>
+                        </div>
+                    </div>
+
                 </div>
 
             </div>
@@ -113,7 +235,7 @@
 
         <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10">
 
-            <!-- Heading with Matching Underline (Updated) -->
+            <!-- Heading -->
             <div class="text-center max-w-3xl mx-auto mb-10 md:mb-16">
                 <div
                     class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/20 mb-5 backdrop-blur-md">
@@ -122,11 +244,13 @@
                 </div>
                 <h2 class="text-2xl sm:text-3xl md:text-5xl font-black text-[#0A0C12] leading-[1.1] tracking-tight">
                     Why Choose Our <br class="hidden sm:block">
-                    <span class="relative inline-block text-[#46B77B] mt-1.5 sm:mt-2">
+                    <span class="relative inline-block text-[#46B77B] mt-2">
                         Tissue Conversion?
-                        <svg class="absolute -bottom-2.5 md:-bottom-3.5 left-0 w-full" height="7" viewBox="0 0 200 10"
-                            preserveAspectRatio="none" fill="none">
-                            <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3" stroke-linecap="round" />
+                        <!-- Yahan 'animate-underline' class add ki hai -->
+                        <svg class="absolute -bottom-2 md:-bottom-3 left-0 w-full animate-underline" height="7"
+                            viewBox="0 0 200 10" preserveAspectRatio="none" fill="none">
+                            <path d="M2 7C50 3 100 2 198 6" pathLength="1" stroke="#46B77B" stroke-width="3"
+                                stroke-linecap="round" />
                         </svg>
                     </span>
                 </h2>
@@ -134,61 +258,81 @@
 
             <!-- Main Container -->
             <div
-                class="bg-white border border-gray-100 rounded-2xl md:rounded-[2rem] shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] overflow-hidden flex flex-row items-stretch min-h-[auto] md:min-h-[400px]">
+                class="bg-white border border-gray-100 rounded-2xl md:rounded-[2rem] shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] overflow-hidden flex flex-col md:flex-row items-stretch min-h-[auto] md:min-h-[500px]">
 
                 <!-- Left Side (Tabs / Menu) -->
-                <div class="w-[35%] md:w-[40%] border-r border-gray-100 flex flex-col bg-white">
+                <div
+                    class="w-full md:w-[40%] border-b md:border-b-0 md:border-r border-gray-100 flex flex-col bg-white">
 
                     <!-- Tab 1 -->
                     <button onclick="openTab('tab1')" id="btn-tab1"
-                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 border-b border-gray-100 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        class="tab-btn w-full text-left px-4 py-3 md:px-6 md:py-4 border-b border-gray-100 flex flex-row items-center gap-4 transition-all duration-300 hover:bg-[#46B77B]/5 active-tab">
                         <div
-                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
-                            <i class="fas fa-feather-alt text-[0.65rem] md:text-base"></i>
+                            class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-gem text-base"></i>
                         </div>
-                        <span class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Gentle
-                            Yet Durable</span>
+                        <span class="font-bold text-gray-800 tab-text text-sm md:text-base leading-snug">Premium
+                            Indonesian Tissue</span>
                     </button>
 
                     <!-- Tab 2 -->
                     <button onclick="openTab('tab2')" id="btn-tab2"
-                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 border-b border-gray-100 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        class="tab-btn w-full text-left px-4 py-3 md:px-6 md:py-4 border-b border-gray-100 flex flex-row items-center gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
                         <div
-                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
-                            <i class="fas fa-th-large text-[0.65rem] md:text-base"></i>
+                            class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-shield-alt text-base"></i>
                         </div>
-                        <span
-                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Versatility
-                            in Applications</span>
+                        <span class="font-bold text-gray-800 tab-text text-sm md:text-base leading-snug">Hygiene &
+                            Quality Assurance</span>
                     </button>
 
                     <!-- Tab 3 -->
                     <button onclick="openTab('tab3')" id="btn-tab3"
-                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 border-b border-gray-100 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        class="tab-btn w-full text-left px-4 py-3 md:px-6 md:py-4 border-b border-gray-100 flex flex-row items-center gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
                         <div
-                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
-                            <i class="fas fa-magic text-[0.65rem] md:text-base"></i>
+                            class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-paint-brush text-base"></i>
                         </div>
-                        <span
-                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Customizable
-                            Designs</span>
+                        <span class="font-bold text-gray-800 tab-text text-sm md:text-base leading-snug">Customized
+                            Packaging & Branding</span>
                     </button>
 
                     <!-- Tab 4 -->
                     <button onclick="openTab('tab4')" id="btn-tab4"
-                        class="tab-btn w-full text-left px-2 py-3 md:px-8 md:py-6 flex flex-col md:flex-row items-start md:items-center gap-1.5 md:gap-4 transition-all duration-300 hover:bg-[#46B77B]/5 border-b-0">
+                        class="tab-btn w-full text-left px-4 py-3 md:px-6 md:py-4 border-b border-gray-100 flex flex-row items-center gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
                         <div
-                            class="w-7 h-7 md:w-10 md:h-10 rounded-lg md:rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
-                            <i class="fas fa-leaf text-[0.65rem] md:text-base"></i>
+                            class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-handshake text-base"></i>
                         </div>
-                        <span
-                            class="font-bold text-gray-800 tab-text text-[0.65rem] md:text-base leading-snug">Environmental
-                            Considerations</span>
+                        <span class="font-bold text-gray-800 tab-text text-sm md:text-base leading-snug">Dedicated B2B
+                            Solutions</span>
+                    </button>
+
+                    <!-- Tab 5 -->
+                    <button onclick="openTab('tab5')" id="btn-tab5"
+                        class="tab-btn w-full text-left px-4 py-3 md:px-6 md:py-4 border-b border-gray-100 flex flex-row items-center gap-4 transition-all duration-300 hover:bg-[#46B77B]/5">
+                        <div
+                            class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-industry text-base"></i>
+                        </div>
+                        <span class="font-bold text-gray-800 tab-text text-sm md:text-base leading-snug">Integrated
+                            Manufacturing Expertise</span>
+                    </button>
+
+                    <!-- Tab 6 -->
+                    <button onclick="openTab('tab6')" id="btn-tab6"
+                        class="tab-btn w-full text-left px-4 py-3 md:px-6 md:py-4 flex flex-row items-center gap-4 transition-all duration-300 hover:bg-[#46B77B]/5 border-b-0">
+                        <div
+                            class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 bg-gray-100 text-gray-400 tab-icon transition-colors">
+                            <i class="fas fa-leaf text-base"></i>
+                        </div>
+                        <span class="font-bold text-gray-800 tab-text text-sm md:text-base leading-snug">Responsible
+                            Manufacturing</span>
                     </button>
                 </div>
 
                 <!-- Right Side (Content) -->
-                <div class="w-[65%] md:w-[60%] bg-[#FAFBF9] relative flex flex-col justify-center">
+                <div class="w-full md:w-[60%] bg-[#FAFBF9] relative flex flex-col justify-center">
                     <!-- Background pattern -->
                     <div class="absolute inset-0 opacity-[0.03]"
                         style="background-image: radial-gradient(#46B77B 1px, transparent 1px); background-size: 20px 20px;">
@@ -196,49 +340,68 @@
 
                     <!-- Inner Text Box -->
                     <div
-                        class="relative z-10 m-3 md:m-8 bg-white backdrop-blur-md p-4 md:p-8 rounded-xl md:rounded-2xl border border-gray-100 shadow-sm h-auto self-center w-full">
+                        class="relative z-10 m-4 md:m-8 bg-white backdrop-blur-md p-6 md:p-10 rounded-xl md:rounded-2xl border border-gray-100 shadow-sm h-auto self-center w-full">
 
                         <!-- Content 1 -->
                         <div id="tab1" class="tab-content block">
-                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Gentle Yet Durable
-                            </h3>
-                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">
-                                Bluebell, our signature tissue brand, epitomizes the perfect balance between softness
-                                and strength. From gentle facial tissues to robust napkins, Bluebell products are
-                                crafted to enhance your everyday moments.
+                            <h3 class="text-lg md:text-2xl font-black text-[#0A0C12] mb-3 md:mb-4">Premium Indonesian
+                                Tissue</h3>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed md:leading-loose">
+                                Directly sourced from Indonesia, ensuring superior softness, hygiene, and consistent
+                                quality for your everyday needs.
                             </p>
                         </div>
 
                         <!-- Content 2 -->
                         <div id="tab2" class="tab-content hidden">
-                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Versatility in
-                                Applications</h3>
-                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">
-                                Whether it's for personal use or for commercial settings, our tissue conversion services
-                                offer versatile solutions. Bluebell tissue products cater to a wide range of
-                                applications, ensuring comfort and convenience.
+                            <h3 class="text-lg md:text-2xl font-black text-[#0A0C12] mb-3 md:mb-4">Hygiene & Quality
+                                Assurance</h3>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed md:leading-loose">
+                                We prioritize your safety. Our rigorous quality control processes guarantee that every
+                                tissue product meets the highest hygiene standards, providing you with confidence in
+                                every use.
                             </p>
                         </div>
 
                         <!-- Content 3 -->
                         <div id="tab3" class="tab-content hidden">
-                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Customizable Designs
-                            </h3>
-                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">
-                                Elevate your brand with customizable tissue designs. We offer a variety of options,
-                                including different sizes, ply options, and printed designs. Personalize your tissue
-                                products to reflect your brand identity.
+                            <h3 class="text-lg md:text-2xl font-black text-[#0A0C12] mb-3 md:mb-4">Customized Packaging
+                                & Branding</h3>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed md:leading-loose">
+                                Tailor your tissue boxes with your unique brand identity. From corporate branding to
+                                hospitality, we offer personalized printing, packaging designs, and various tissue box
+                                formats to elevate your brand.
                             </p>
                         </div>
 
                         <!-- Content 4 -->
                         <div id="tab4" class="tab-content hidden">
-                            <h3 class="text-sm md:text-3xl font-black text-[#0A0C12] mb-2 md:mb-4">Environmental
-                                Considerations</h3>
-                            <p class="text-gray-600 text-[0.65rem] md:text-base leading-relaxed md:leading-loose">
-                                Our products are not just about quality; they are also about environmental
-                                responsibility. Our tissue conversion process is optimized for sustainability, using
-                                materials and processes that minimize environmental impact.
+                            <h3 class="text-lg md:text-2xl font-black text-[#0A0C12] mb-3 md:mb-4">Dedicated B2B
+                                Solutions</h3>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed md:leading-loose">
+                                We provide flexible and scalable solutions specifically designed for business needs,
+                                whether you operate in hospitality, corporate offices, healthcare, or retail.
+                            </p>
+                        </div>
+
+                        <!-- Content 5 -->
+                        <div id="tab5" class="tab-content hidden">
+                            <h3 class="text-lg md:text-2xl font-black text-[#0A0C12] mb-3 md:mb-4">Integrated
+                                Manufacturing Expertise</h3>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed md:leading-loose">
+                                With our state-of-the-art facilities and under-one-roof operations, we maintain complete
+                                control over the production process, ensuring efficiency, consistency, and premium
+                                quality in every batch.
+                            </p>
+                        </div>
+
+                        <!-- Content 6 -->
+                        <div id="tab6" class="tab-content hidden">
+                            <h3 class="text-lg md:text-2xl font-black text-[#0A0C12] mb-3 md:mb-4">Responsible
+                                Manufacturing</h3>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed md:leading-loose">
+                                We are committed to a greener tomorrow. Our tissue conversion processes are optimized
+                                for sustainability, using materials and methods that minimize environmental impact.
                             </p>
                         </div>
                     </div>
@@ -248,107 +411,180 @@
         </div>
     </section>
 
-    <!-- ═══════════════ INDUSTRIES WE SERVE (ALL SCREENS 1-ROW) ═══════════════ -->
-    <section id="industries"
-        class="fade-in-section relative z-10 py-12 md:py-16 min-[991px]:py-24 bg-[#050806] overflow-hidden border-b border-white/5 font-sans">
+    <!-- ═══════════════ YOUR BRAND. OUR EXPERTISE. ═══════════════ -->
+    <section id="your-brand" class="relative z-10 py-16 md:py-24 bg-transparent overflow-hidden font-sans">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 min-[991px]:px-12">
 
-        <!-- Background Glow -->
-        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
-            <div
-                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[#46B77B]/10 blur-[150px] rounded-full mix-blend-screen">
+            <!-- Grid layout: 991px se side-by-side ho jayega -->
+            <div class="grid grid-cols-1 min-[991px]:grid-cols-2 gap-10 min-[991px]:gap-16 items-stretch">
+
+                <!-- Left Side: Image Area -->
+                <!-- Mobile par height 'h-64' (256px) kar di hai taake image perfect fit ho, Desktop par 'h-auto' -->
+                <div
+                    class="relative w-full rounded-[2rem] overflow-hidden shadow-2xl group reveal-left bg-[#FAFBF9] h-64 sm:h-80 min-[991px]:h-auto">
+                    <img src="images/custom-tissue-boxes.jpeg" alt=""
+                        class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                </div>
+
+                <!-- Right Side: Text & Icons -->
+                <div class="flex flex-col justify-center reveal-right py-4">
+
+                    <h2
+                        class="text-xl sm:text-3xl min-[991px]:text-[2.2rem] xl:text-[2.5rem] font-black text-[#0A0C12] leading-tight tracking-tight mb-8 pr-2 min-[991px]:whitespace-nowrap">
+                        Your Brand.
+                        <span class="relative inline-block text-[#46B77B]">
+                            Our Expertise.
+                            <svg class="absolute -bottom-1.5 md:-bottom-2.5 left-0 w-full animate-underline" height="7"
+                                viewBox="0 0 200 10" preserveAspectRatio="none" fill="none">
+                                <path d="M2 7C50 3 100 2 198 6" pathLength="1" stroke="#46B77B" stroke-width="3"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <p
+                        class="text-gray-600 text-sm sm:text-base min-[991px]:text-base leading-relaxed md:leading-loose mb-10">
+                        Transform an everyday essential into a powerful brand touchpoint with our customized tissue
+                        boxes. From corporate branding to hospitality and commercial applications, we offer personalized
+                        printing, packaging designs and tissue box formats.
+                    </p>
+
+                    <!-- Icons Grid -->
+                    <div class="grid grid-cols-3 sm:grid-cols-6 gap-3 sm:gap-4 min-[991px]:gap-5">
+
+                        <!-- Icons 1 to 6 -->
+                        <div
+                            class="aspect-square flex items-center justify-center bg-[#FAFBF9] rounded-2xl border border-gray-100 hover:shadow-[0_8px_20px_rgba(70,183,123,0.15)] hover:border-[#46B77B]/30 hover:-translate-y-1 transition-all duration-300 group cursor-pointer">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white shadow-sm group-hover:bg-[#46B77B] transition-colors duration-300">
+                                <i
+                                    class="fas fa-bed text-[#46B77B] text-base sm:text-xl group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                        </div>
+
+                        <div
+                            class="aspect-square flex items-center justify-center bg-[#FAFBF9] rounded-2xl border border-gray-100 hover:shadow-[0_8px_20px_rgba(70,183,123,0.15)] hover:border-[#46B77B]/30 hover:-translate-y-1 transition-all duration-300 group cursor-pointer">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white shadow-sm group-hover:bg-[#46B77B] transition-colors duration-300">
+                                <i
+                                    class="fas fa-building text-[#46B77B] text-base sm:text-xl group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                        </div>
+
+                        <div
+                            class="aspect-square flex items-center justify-center bg-[#FAFBF9] rounded-2xl border border-gray-100 hover:shadow-[0_8px_20px_rgba(70,183,123,0.15)] hover:border-[#46B77B]/30 hover:-translate-y-1 transition-all duration-300 group cursor-pointer">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white shadow-sm group-hover:bg-[#46B77B] transition-colors duration-300">
+                                <i
+                                    class="fas fa-utensils text-[#46B77B] text-base sm:text-xl group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                        </div>
+
+                        <div
+                            class="aspect-square flex items-center justify-center bg-[#FAFBF9] rounded-2xl border border-gray-100 hover:shadow-[0_8px_20px_rgba(70,183,123,0.15)] hover:border-[#46B77B]/30 hover:-translate-y-1 transition-all duration-300 group cursor-pointer">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white shadow-sm group-hover:bg-[#46B77B] transition-colors duration-300">
+                                <i
+                                    class="fas fa-briefcase-medical text-[#46B77B] text-base sm:text-xl group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                        </div>
+
+                        <div
+                            class="aspect-square flex items-center justify-center bg-[#FAFBF9] rounded-2xl border border-gray-100 hover:shadow-[0_8px_20px_rgba(70,183,123,0.15)] hover:border-[#46B77B]/30 hover:-translate-y-1 transition-all duration-300 group cursor-pointer">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white shadow-sm group-hover:bg-[#46B77B] transition-colors duration-300">
+                                <i
+                                    class="fas fa-shopping-bag text-[#46B77B] text-base sm:text-xl group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                        </div>
+
+                        <div
+                            class="aspect-square flex items-center justify-center bg-[#FAFBF9] rounded-2xl border border-gray-100 hover:shadow-[0_8px_20px_rgba(70,183,123,0.15)] hover:border-[#46B77B]/30 hover:-translate-y-1 transition-all duration-300 group cursor-pointer">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white shadow-sm group-hover:bg-[#46B77B] transition-colors duration-300">
+                                <i
+                                    class="fas fa-tag text-[#46B77B] text-base sm:text-xl group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
             </div>
         </div>
+    </section>
 
+    <!-- ═══════════════ BLUE BELL SIGNATURE BRAND ═══════════════ -->
+    <section id="blue-bell"
+        class="relative z-10 py-16 md:py-24 bg-[#FAFBF9] overflow-hidden font-sans border-t border-gray-200/50">
+
+        <!-- Subtle Background Pattern -->
+        <div class="absolute inset-0 opacity-[0.03]"
+            style="background-image: radial-gradient(#46B77B 1px, transparent 1px); background-size: 30px 30px;"></div>
+
+        <!-- Decorative Background Glow behind image -->
         <div
-            class="max-w-7xl mx-auto px-1 sm:px-4 md:px-6 min-[991px]:px-8 lg:px-12 relative z-10 flex flex-col items-center">
+            class="absolute top-1/2 right-0 w-[500px] h-[500px] bg-[#46B77B]/10 blur-[100px] rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none">
+        </div>
 
-            <!-- Heading (Badge) -->
-            <div
-                class="inline-flex items-center gap-1.5 md:gap-2 py-1 md:py-2 px-2 md:px-6 rounded-full bg-[#46B77B]/10 border border-[#46B77B]/30 mb-6 md:mb-16 backdrop-blur-md">
-                <span
-                    class="text-[0.55rem] md:text-xs font-bold tracking-[0.1em] md:tracking-[0.25em] uppercase text-[#61CE70]">Industries
-                    We Serve</span>
-            </div>
+        <div class="max-w-7xl mx-auto px-4 md:px-8 min-[991px]:px-12 relative z-10">
 
-            <!-- 5 Items in ONE ROW for ALL Screens -->
-            <div
-                class="flex flex-row flex-nowrap items-start justify-between w-full gap-1 sm:gap-2 md:gap-4 min-[991px]:gap-8 lg:gap-12">
+            <!-- 991px par Desktop Grid, Mobile par 1 Column -->
+            <div class="grid grid-cols-1 min-[991px]:grid-cols-12 gap-10 min-[991px]:gap-6 items-center">
 
-                <!-- Item 1 -->
-                <div class="group flex flex-col items-center text-center cursor-default flex-1">
-                    <div
-                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-[#46B77B]/50 group-hover:bg-[#46B77B]/10 group-hover:scale-110 transition-all duration-500 relative">
-                        <div
-                            class="absolute inset-0 bg-[#46B77B]/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                        <i
-                            class="fas fa-store text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-[#61CE70] transition-colors relative z-10"></i>
-                    </div>
-                    <h3
-                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
-                        Retail</h3>
+                <!-- 1. LEFT SIDE: Logo & Tagline -->
+                <div
+                    class="min-[991px]:col-span-3 flex flex-col items-center min-[991px]:items-start text-center min-[991px]:text-left">
+                    <img src="images/brand-75.png" alt="Blue Bell Logo"
+                        class="w-40 md:w-52 h-auto mb-5 object-contain drop-shadow-sm">
+
+                    <p class="text-[#0A0C12] font-bold text-base md:text-lg leading-tight">
+                        Softness You Can Feel.<br>
+                        <span class="text-[#46B77B]">Quality You Can Trust.</span>
+                    </p>
                 </div>
 
-                <!-- Item 2 -->
-                <div class="group flex flex-col items-center text-center cursor-default flex-1">
-                    <div
-                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-amber-400/50 group-hover:bg-amber-400/10 group-hover:scale-110 transition-all duration-500 relative">
-                        <div
-                            class="absolute inset-0 bg-amber-400/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                        <i
-                            class="fa-solid fa-hospital text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-amber-400 transition-colors relative z-10"></i>
-                    </div>
-                    <h3
-                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
-                        Hospitality</h3>
+                <!-- 2. MIDDLE: Divider Line (991px+ only) -->
+                <div class="hidden min-[991px]:flex min-[991px]:col-span-1 justify-center">
+                    <div class="w-[1.5px] h-32 bg-gray-200/80 rounded-full"></div>
                 </div>
 
-                <!-- Item 3 -->
-                <div class="group flex flex-col items-center text-center cursor-default flex-1">
-                    <div
-                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-amber-400/50 group-hover:bg-amber-400/10 group-hover:scale-110 transition-all duration-500 relative">
-                        <div
-                            class="absolute inset-0 bg-amber-400/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                        <!-- Icon: Coffee Cup (Restaurants & Cafe) -->
-                        <i
-                            class="fas fa-mug-hot text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-amber-400 transition-colors relative z-10"></i>
+                <!-- 3. RIGHT SIDE: Text Content -->
+                <div class="min-[991px]:col-span-4 flex flex-col justify-center text-center min-[991px]:text-left z-10">
+                    <div class="inline-flex items-center justify-center min-[991px]:justify-start gap-2 mb-3">
+                        <span
+                            class="text-[0.65rem] md:text-xs font-extrabold tracking-[0.2em] uppercase text-[#46B77B]">Introducing
+                            Our Signature Brand</span>
                     </div>
-                    <h3
-                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
-                        Restaurants & Cafe</h3>
+
+                    <h3 class="text-3xl md:text-4xl font-black text-[#0A0C12] mb-4 tracking-tight">Blue Bell</h3>
+
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
+                        Introducing Blue Bell, our signature facial tissue brand, developed to bring premium softness,
+                        hygiene and everyday comfort together. Crafted using carefully selected Indonesian tissue.
+                    </p>
+
+                    <!-- Sirf Text (No Button) -->
+                    <div class="flex justify-center min-[991px]:justify-start mt-2">
+                        <span class="text-[#46B77B] font-extrabold text-xs md:text-sm tracking-widest uppercase">
+                            Coming Soon to the Consumer Market
+                        </span>
+                    </div>
                 </div>
 
-                <!-- Item 4 -->
-                <div class="group flex flex-col items-center text-center cursor-default flex-1">
+                <!-- 4. FAR RIGHT: Tissue Box Image -->
+                <div
+                    class="min-[991px]:col-span-4 relative w-full max-w-[400px] mx-auto min-[991px]:mx-0 mt-10 min-[991px]:mt-0 z-20">
+                    <!-- Image Container with rounded corners and subtle shadow -->
                     <div
-                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-pink-400/50 group-hover:bg-pink-400/10 group-hover:scale-110 transition-all duration-500 relative">
-                        <div
-                            class="absolute inset-0 bg-pink-400/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                        <!-- Icon: Gift (Events & Special Occasions) -->
-                        <i
-                            class="fas fa-gift text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-pink-400 transition-colors relative z-10"></i>
-                    </div>
-                    <h3
-                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
-                        Events and Special Occasions</h3>
-                </div>
+                        class="relative w-full rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-15px_rgba(0,0,0,0.15)] border border-white/50 bg-white">
+                        <img src="images/Blue-Bell-Box.jpeg" alt="Blue Bell Premium Tissues"
+                            class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700 ease-out">
 
-                <!-- Item 5 -->
-                <div class="group flex flex-col items-center text-center cursor-default flex-1">
-                    <div
-                        class="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 min-[991px]:w-20 min-[991px]:h-20 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-1.5 md:mb-4 min-[991px]:mb-6 group-hover:border-[#46B77B]/50 group-hover:bg-[#46B77B]/10 group-hover:scale-110 transition-all duration-500 relative">
-                        <div
-                            class="absolute inset-0 bg-[#46B77B]/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        <!-- Subtle Inner Shadow Overlay -->
+                        <div class="absolute inset-0 ring-1 ring-inset ring-black/5 rounded-[2rem] pointer-events-none">
                         </div>
-                        <i
-                            class="fas fa-ellipsis-h text-[0.6rem] sm:text-base md:text-xl min-[991px]:text-3xl text-gray-400 group-hover:text-[#61CE70] transition-colors relative z-10"></i>
                     </div>
-                    <h3
-                        class="text-[0.5rem] sm:text-[0.65rem] md:text-sm min-[991px]:text-lg font-bold text-gray-400 group-hover:text-white transition-colors leading-tight">
-                        And more...</h3>
                 </div>
 
             </div>

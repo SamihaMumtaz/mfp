@@ -3941,3 +3941,16 @@ section.active svg path {
         z-index: 10 !important;
     }
 }
+
+/* Underline Draw Animation */
+.animate-underline path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: drawLine 1.5s ease-out 0.3s forwards;
+}
+
+@keyframes drawLine {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
