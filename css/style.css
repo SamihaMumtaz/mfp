@@ -3954,3 +3954,470 @@ section.active svg path {
         stroke-dashoffset: 0;
     }
 }
+
+/* ============================================================
+   SERVICES SHOWCASE SECTION — FULL CSS
+   Desktop (991px+): 6 Columns Vertical + Icon Bottom-Left Overlap
+   Mobile (<991px): Horizontal Cards (Image Left + Text Right) + Icon Top-Left
+============================================================ */
+#services-showcase {
+    position: relative;
+    width: 100%;
+    background: linear-gradient(180deg, #F4FBF6 0%, #FAFBF9 55%, #FFFFFF 100%);
+    padding: 2.75rem 0 3.5rem;
+    overflow: hidden;
+    z-index: 10;
+}
+
+@media (min-width: 991px) {
+    #services-showcase {
+        padding: 4.5rem 0 5.5rem;
+    }
+}
+
+/* ============================================================
+   HEADER / TEXT
+============================================================ */
+.services-showcase-header {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 2rem;
+    padding: 0 1rem;
+}
+
+@media (min-width: 991px) {
+    .services-showcase-header {
+        margin-bottom: 3.25rem;
+    }
+}
+
+.services-showcase-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+}
+
+.services-showcase-label .line {
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: #46B77B;
+}
+
+.services-showcase-label .text {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #46B77B;
+    white-space: nowrap;
+}
+
+@media (min-width: 991px) {
+    .services-showcase-label {
+        gap: 0.75rem;
+        margin-bottom: 1.1rem;
+    }
+    .services-showcase-label .line {
+        width: 2.5rem;
+    }
+    .services-showcase-label .text {
+        font-size: 0.68rem;
+        letter-spacing: 0.3em;
+    }
+}
+
+.services-showcase-title {
+    font-size: clamp(1.45rem, 6.2vw, 2rem);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: #0A0C12;
+    margin-bottom: 0.85rem;
+}
+
+@media (min-width: 991px) {
+    .services-showcase-title {
+        font-size: clamp(2rem, 3.8vw, 3.1rem);
+        line-height: 1.08;
+    }
+}
+
+.services-showcase-title .green {
+    color: #46B77B;
+    display: block;
+}
+
+.services-showcase-subtitle {
+    font-size: 0.8rem;
+    line-height: 1.65;
+    color: #4B5563;
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+@media (min-width: 480px) {
+    .services-showcase-subtitle {
+        font-size: 0.85rem;
+        max-width: 460px;
+    }
+}
+
+@media (min-width: 991px) {
+    .services-showcase-subtitle {
+        font-size: 0.98rem;
+        max-width: 680px;
+    }
+}
+
+/* ============================================================
+   GRID
+============================================================ */
+.services-showcase-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+@media (min-width: 600px) and (max-width: 990px) {
+    .services-showcase-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.1rem;
+        padding: 0 1.5rem;
+    }
+}
+
+@media (min-width: 991px) {
+    .services-showcase-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 1.1rem;
+        padding: 0 1.5rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .services-showcase-grid {
+        gap: 1.25rem;
+        padding: 0 2rem;
+    }
+}
+
+/* ============================================================
+   CARD BASE
+============================================================ */
+.service-card {
+    position: relative;
+    background: #FFFFFF;
+    border-radius: 1.15rem;
+    overflow: hidden;
+    border: 1px solid rgba(229, 231, 235, 0.75);
+    box-shadow: 0 4px 20px -8px rgba(10, 12, 18, 0.08);
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    height: 128px;
+    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.45s ease,
+                border-color 0.3s ease,
+                opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 600px) and (max-width: 990px) {
+    .service-card {
+        height: 150px;
+    }
+}
+
+@media (min-width: 991px) {
+    .service-card {
+        flex-direction: column;
+        height: auto;
+        min-height: 0;
+        border-radius: 1.25rem;
+    }
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px -15px rgba(70, 183, 123, 0.25);
+    border-color: rgba(70, 183, 123, 0.45);
+}
+
+/* ============================================================
+   IMAGE AREA
+============================================================ */
+.service-card-image {
+    position: relative;
+    width: 36%;
+    flex-shrink: 0;
+    overflow: hidden;
+    background: #F3F4F6;
+    height: 100%;
+}
+
+@media (min-width: 991px) {
+    .service-card-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        overflow: visible;
+    }
+}
+
+.service-card-image .img-clip {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+@media (min-width: 991px) {
+    .service-card-image .img-clip {
+        border-radius: 1.25rem 1.25rem 0 0;
+    }
+}
+
+.service-card-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.service-card:hover .service-card-image img {
+    transform: scale(1.08);
+}
+
+/* ============================================================
+   ICON BADGE
+   Mobile: Top-Left (Image ke andar)
+   Desktop (991px+): Bottom-Left Overlap (Image + Content ke darmiyan)
+============================================================ */
+.service-card-icon {
+    position: absolute;
+    top: 0.55rem;
+    left: 0.55rem;
+    width: 2.15rem;
+    height: 2.15rem;
+    border-radius: 0.65rem;
+    background: #46B77B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 6px 14px rgba(70, 183, 123, 0.35);
+    z-index: 6;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+                background 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+@media (min-width: 600px) and (max-width: 990px) {
+    .service-card-icon {
+        width: 2.35rem;
+        height: 2.35rem;
+        top: 0.65rem;
+        left: 0.65rem;
+    }
+}
+
+@media (min-width: 991px) {
+    .service-card-icon {
+        top: auto;
+        bottom: -1.3rem;
+        left: 0.9rem;
+        width: 2.55rem;
+        height: 2.55rem;
+        border-radius: 0.75rem;
+        border: 3px solid #FFFFFF;
+    }
+}
+
+.service-card:hover .service-card-icon {
+    transform: scale(1.12) rotate(-6deg);
+    background: #3ca56b;
+    box-shadow: 0 8px 18px rgba(70, 183, 123, 0.5);
+}
+
+.service-card-icon i {
+    color: #FFFFFF;
+    font-size: 0.88rem;
+}
+
+@media (min-width: 991px) {
+    .service-card-icon i {
+        font-size: 0.98rem;
+    }
+}
+
+/* ============================================================
+   CONTENT AREA
+============================================================ */
+.service-card-content {
+    padding: 0.75rem 0.85rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+}
+
+@media (min-width: 600px) and (max-width: 990px) {
+    .service-card-content {
+        padding: 0.9rem 1rem;
+    }
+}
+
+@media (min-width: 991px) {
+    .service-card-content {
+        padding: 2rem 0.95rem 1.15rem;
+        justify-content: flex-start;
+    }
+}
+
+.service-card-title {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #0A0C12;
+    margin-bottom: 0.28rem;
+    line-height: 1.22;
+    transition: color 0.3s ease;
+}
+
+@media (min-width: 600px) and (max-width: 990px) {
+    .service-card-title {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 991px) {
+    .service-card-title {
+        font-size: 0.92rem;
+        margin-bottom: 0.45rem;
+    }
+}
+
+.service-card:hover .service-card-title {
+    color: #46B77B;
+}
+
+.service-card-desc {
+    font-size: 0.66rem;
+    line-height: 1.45;
+    color: #6B7280;
+    margin-bottom: 0.45rem;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (min-width: 600px) and (max-width: 990px) {
+    .service-card-desc {
+        font-size: 0.72rem;
+        -webkit-line-clamp: 4;
+    }
+}
+
+@media (min-width: 991px) {
+    .service-card-desc {
+        font-size: 0.73rem;
+        line-height: 1.55;
+        margin-bottom: 0.9rem;
+        -webkit-line-clamp: unset;
+    }
+}
+
+.service-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #46B77B;
+    margin-top: auto;
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+@media (min-width: 991px) {
+    .service-card-link {
+        font-size: 0.72rem;
+    }
+}
+
+.service-card:hover .service-card-link {
+    gap: 0.6rem;
+    color: #3ca56b;
+}
+
+.service-card-link i {
+    font-size: 0.58rem;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-card-link i {
+    transform: translateX(4px);
+}
+
+/* ============================================================
+   REPLAY SCROLL ANIMATIONS
+============================================================ */
+.services-showcase-header > * {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.service-card {
+    opacity: 0;
+    transform: translateY(38px) scale(0.97);
+}
+
+#services-showcase.is-visible .services-showcase-header > * {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#services-showcase.is-visible .services-showcase-label { transition-delay: 0.05s; }
+#services-showcase.is-visible .services-showcase-title { transition-delay: 0.15s; }
+#services-showcase.is-visible .services-showcase-subtitle { transition-delay: 0.25s; }
+
+#services-showcase.is-visible .service-card {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+#services-showcase.is-visible .service-card:nth-child(1) { transition-delay: 0.10s; }
+#services-showcase.is-visible .service-card:nth-child(2) { transition-delay: 0.18s; }
+#services-showcase.is-visible .service-card:nth-child(3) { transition-delay: 0.26s; }
+#services-showcase.is-visible .service-card:nth-child(4) { transition-delay: 0.34s; }
+#services-showcase.is-visible .service-card:nth-child(5) { transition-delay: 0.42s; }
+#services-showcase.is-visible .service-card:nth-child(6) { transition-delay: 0.50s; }
+
+#services-showcase.is-visible .service-card:hover {
+    transform: translateY(-6px) scale(1);
+    transition-delay: 0s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .service-card,
+    .service-card-image img,
+    .service-card-icon,
+    .service-card-link,
+    .services-showcase-header > * {
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

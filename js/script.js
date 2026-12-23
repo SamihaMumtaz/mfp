@@ -1212,3 +1212,26 @@ document.addEventListener('DOMContentLoaded', function () {
     // Initial state
     collapse();
 })();
+
+/* ============================================================
+   SERVICES SHOWCASE — Replay Scroll Animation
+============================================================ */
+document.addEventListener('DOMContentLoaded', function () {
+    const section = document.getElementById('services-showcase');
+    if (!section) return;
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                section.classList.add('is-visible');
+            } else {
+                section.classList.remove('is-visible');
+            }
+        });
+    }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -40px 0px'
+    });
+
+    observer.observe(section);
+});

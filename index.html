@@ -32,9 +32,8 @@
     <div id="header-placeholder" class="contents"></div>
 
 
-    <!-- HERO SECTION -->
-    <section id="home"
-        class="hero-section relative z-10 w-full h-screen min-h-[600px] overflow-hidden flex flex-col justify-center items-center">
+    <!-- HERO SECTION (Clean Video, No Text Overlay) -->
+    <section id="home" class="hero-section relative z-10 w-full h-screen min-h-[600px] overflow-hidden">
 
         <!-- Background Video -->
         <div class="absolute inset-0 -z-10 bg-[#050806] overflow-hidden">
@@ -45,62 +44,123 @@
             </video>
         </div>
 
-        <!-- Center Content -->
-        <div class="relative z-20 w-full max-w-6xl mx-auto px-4 flex flex-col items-center text-center mt-10">
+    </section>
 
-            <!-- Top Floating Pill -->
-            <div
-                class="inline-flex items-center gap-2 py-1.5 px-4 md:py-2 md:px-5 rounded-full text-[10px] md:text-xs font-bold tracking-widest uppercase text-white bg-white/10 backdrop-blur-md border border-white/20 mb-6 shadow-lg">
-                <i class="fas fa-leaf text-[#61CE70]"></i>
-                Premium Packaging
+    <!-- ═══════════════ SERVICES SHOWCASE SECTION ═══════════════ -->
+    <section id="services-showcase">
+
+        <div class="services-showcase-header">
+            <div class="services-showcase-label">
+                <span class="line"></span>
+                <span class="text">Our Services</span>
+                <span class="line"></span>
             </div>
 
-            <!-- Main Heading -->
-            <h1
-                class="font-black leading-[1.15] tracking-tight text-white mb-4 drop-shadow-2xl select-none flex flex-col items-center">
+            <h2 class="services-showcase-title">
+                Everything Your Brand Needs.
+                <span class="green">Under One Roof.</span>
+            </h2>
 
-                <!-- Line 1: Fixed Text -->
-                <span class="block whitespace-nowrap text-[clamp(1rem,3.5vw,3.5rem)]">
-                    We Are Solutions For Your
-                </span>
-
-                <!-- Line 2: Typing Text -->
-                <span class="block min-h-[1.2em] mt-1 md:mt-2 text-[clamp(1.2rem,4.5vw,4.5rem)]">
-                    <span id="typedText"
-                        class="text-transparent bg-clip-text bg-gradient-to-r from-[#61CE70] to-[#46B77B]"></span>
-                    <!-- Blinking Cursor -->
-                    <span class="inline-block w-1.5 h-[0.8em] bg-[#61CE70] ml-1 animate-pulse align-middle"></span>
-                </span>
-
-            </h1>
-
-            <!-- Dynamic Paragraph -->
-            <p id="dynamicDesc"
-                class="text-[11px] sm:text-xs md:text-base text-gray-200 mb-6 md:mb-8 max-w-2xl mx-auto transition-opacity duration-300 drop-shadow-md px-2">
-                Offset printing is a high-quality, cost-effective method ideal for large volumes.
+            <p class="services-showcase-subtitle">
+                From printing to finished packaging, we handle every step in-house so your product looks right and
+                reaches the market faster.
             </p>
+        </div>
 
-            <!-- Buttons -->
-            <div
-                class="flex flex-row justify-center items-center gap-2 md:gap-4 w-full max-w-[340px] sm:max-w-[400px] mx-auto mt-2 md:mt-6">
+        <div class="services-showcase-grid">
 
-                <!-- Dynamic Primary Button -->
-                <a href="offset-printing.html" id="dynamicBtnStart"
-                    class="flex-1 flex items-center justify-center gap-1.5 md:gap-2 py-3 md:py-3.5 px-3 md:px-6 rounded-lg md:rounded-xl font-bold text-[11px] sm:text-xs md:text-sm text-white bg-[#46B77B] hover:bg-[#3ca56b] hover:-translate-y-1 transition-all group whitespace-nowrap shadow-lg shadow-[#46B77B]/30">
-                    <span id="btnStartText" class="truncate mt-[1px]">Offset Printing</span>
-                    <i
-                        class="fas fa-arrow-right text-[0.8em] shrink-0 transition-transform group-hover:translate-x-1 mt-[1px]"></i>
-                </a>
+            <!-- 1. Offset Printing -->
+            <a href="offset-printing.html" class="service-card">
+                <div class="service-card-image">
+                    <div class="img-clip">
+                        <img src="images/flexible-printing.png" alt="Offset Printing" loading="lazy">
+                    </div>
+                    <div class="service-card-icon"><i class="fas fa-print"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <h3 class="service-card-title">Offset Printing</h3>
+                    <p class="service-card-desc">Sharp, vibrant cartons, boxes and printed material ready for retail
+                        shelves.</p>
+                    <span class="service-card-link">View Service <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
 
-                <!-- Static Secondary Button -->
-                <a href="contact.html"
-                    class="flex-1 flex items-center justify-center gap-1.5 md:gap-2 py-3 md:py-3.5 px-3 md:px-6 rounded-lg md:rounded-xl font-bold text-[11px] sm:text-xs md:text-sm text-white bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 hover:-translate-y-1 transition-all group whitespace-nowrap">
-                    <span class="truncate mt-[1px]">Contact Us</span>
-                    <i
-                        class="fas fa-envelope text-[0.8em] shrink-0 transition-transform group-hover:scale-110 mt-[1px]"></i>
-                </a>
+            <!-- 2. Roll to Roll Labels -->
+            <a href="roll-to-roll.html" class="service-card">
+                <div class="service-card-image">
+                    <div class="img-clip">
+                        <img src="images/flexible-printing-4.png" alt="Roll to Roll Labels" loading="lazy">
+                    </div>
+                    <div class="service-card-icon"><i class="fas fa-tags"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <h3 class="service-card-title">Roll to Roll Labels</h3>
+                    <p class="service-card-desc">Self-adhesive labels printed on rolls for fast, automatic application.
+                    </p>
+                    <span class="service-card-link">View Service <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
 
-            </div>
+            <!-- 3. Flexible Packaging -->
+            <a href="flexible-packaging.html" class="service-card">
+                <div class="service-card-image">
+                    <div class="img-clip">
+                        <img src="images/flexible-printing-3.png" alt="Flexible Packaging" loading="lazy">
+                    </div>
+                    <div class="service-card-icon"><i class="fas fa-layer-group"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <h3 class="service-card-title">Flexible Packaging</h3>
+                    <p class="service-card-desc">Printed and laminated films and pouches that keep products fresh.</p>
+                    <span class="service-card-link">View Service <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <!-- 4. Tissue Conversion -->
+            <a href="tissue-conversion.html" class="service-card">
+                <div class="service-card-image">
+                    <div class="img-clip">
+                        <img src="images/Pop-Up-Tissues.jpeg" alt="Tissue Conversion" loading="lazy">
+                    </div>
+                    <div class="service-card-icon"><i class="fas fa-toilet-paper"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <h3 class="service-card-title">Tissue Conversion</h3>
+                    <p class="service-card-desc">Branded tissues, napkins and wraps converted to your size and spec.</p>
+                    <span class="service-card-link">View Service <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <!-- 5. Plastic Packaging -->
+            <a href="plastic-packaging.html" class="service-card">
+                <div class="service-card-image">
+                    <div class="img-clip">
+                        <img src="images/service-plastic.jpeg" alt="Plastic Packaging" loading="lazy">
+                    </div>
+                    <div class="service-card-icon"><i class="fas fa-box"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <h3 class="service-card-title">Plastic Packaging</h3>
+                    <p class="service-card-desc">Wide-mouth PET jars and bottles with secure tamper-evident caps.</p>
+                    <span class="service-card-link">View Service <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <!-- 6. Laminated Tubes -->
+            <a href="laminated-tubes.html" class="service-card">
+                <div class="service-card-image">
+                    <div class="img-clip">
+                        <img src="images/laminated-tube-3.png" alt="Laminated Tubes" loading="lazy">
+                    </div>
+                    <div class="service-card-icon"><i class="fas fa-flask"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <h3 class="service-card-title">Laminated Tubes</h3>
+                    <p class="service-card-desc">Printed squeeze tubes for cosmetics, pharma and personal care.</p>
+                    <span class="service-card-link">View Service <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+
         </div>
     </section>
 
@@ -315,125 +375,9 @@
         </div>
     </section>
 
-    <!-- ═══════════════ VIDEO SECTION (AUTOPLAY & CLEAN) ═══════════════ -->
-    <section id="video-section"
-        class="relative z-10 w-full py-16 md:py-24 bg-[#FAFBF9] overflow-hidden font-sans border-t border-gray-200/50 scroll-mt-24">
-
-        <!-- Background Glows -->
-        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
-            <div
-                class="absolute top-1/2 left-0 w-[500px] h-[500px] bg-[#46B77B]/5 blur-[120px] rounded-full -translate-y-1/2">
-            </div>
-            <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#61CE70]/5 blur-[100px] rounded-full"></div>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10">
-
-            <div class="flex flex-col min-[991px]:flex-row items-center gap-10 min-[991px]:gap-16">
-
-                <!-- Text Column (Left) -->
-                <div class="w-full min-[991px]:w-5/12 flex flex-col items-start">
-                    <div class="flex items-center gap-3 mb-5 md:mb-6">
-                        <span class="h-px w-10 bg-[#46B77B]"></span>
-                        <span class="text-[0.65rem] font-bold tracking-[0.3em] uppercase text-[#46B77B]">See Us In
-                            Action</span>
-                    </div>
-
-                    <!-- Heading -->
-                    <h2
-                        class="text-3xl sm:text-4xl md:text-5xl min-[991px]:text-[2rem] lg:text-[2.5rem] font-black text-[#0A0C12] leading-[1.15] tracking-[-0.02em] mb-6">
-                        Inside Our
-                        <span class="relative inline-block text-[#46B77B]">
-                            Production Floor.
-                            <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
-                                preserveAspectRatio="none" fill="none">
-                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3"
-                                    stroke-linecap="round" />
-                            </svg>
-                        </span>
-                    </h2>
-
-                    <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-8 max-w-md">
-                        Take a virtual tour of our state-of-the-art printing and packaging facility. From high-speed
-                        offset printing to precise tissue conversion, see how we bring your brand to life with unmatched
-                        quality.
-                    </p>
-
-                    <!-- Key Points -->
-                    <div class="flex flex-col gap-4 mb-8">
-                        <div class="flex items-center gap-3">
-                            <div class="w-6 h-6 rounded-full bg-[#46B77B]/10 flex items-center justify-center shrink-0">
-                                <i class="fas fa-check text-[#46B77B] text-xs"></i>
-                            </div>
-                            <span class="text-sm font-semibold text-gray-700">Advanced Machinery & Technology</span>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <div class="w-6 h-6 rounded-full bg-[#46B77B]/10 flex items-center justify-center shrink-0">
-                                <i class="fas fa-check text-[#46B77B] text-xs"></i>
-                            </div>
-                            <span class="text-sm font-semibold text-gray-700">100% Quality Control</span>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <div class="w-6 h-6 rounded-full bg-[#46B77B]/10 flex items-center justify-center shrink-0">
-                                <i class="fas fa-check text-[#46B77B] text-xs"></i>
-                            </div>
-                            <span class="text-sm font-semibold text-gray-700">Eco-Friendly Processes</span>
-                        </div>
-                    </div>
-
-                    <a href="contact.html"
-                        class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#0A0C12] text-white text-sm font-bold rounded-lg hover:bg-[#46B77B] transition-all shadow-md group">
-                        Visit Our Factory <i
-                            class="fas fa-arrow-right transition-transform group-hover:translate-x-1"></i>
-                    </a>
-                </div>
-
-                <!-- Video Column (Right) -->
-                <div class="w-full min-[991px]:w-7/12 relative">
-                    <!-- Decorative background elements -->
-                    <div
-                        class="absolute -inset-4 bg-gradient-to-tr from-[#46B77B]/20 to-transparent rounded-[2.5rem] blur-lg z-0">
-                    </div>
-
-                    <!-- Video Container -->
-                    <div
-                        class="relative z-10 rounded-[1.5rem] md:rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-15px_rgba(0,0,0,0.2)] border-4 md:border-8 border-white bg-[#0A0C12] group aspect-video relative">
-
-                        <!-- YAHAN VIDEO TAG LAGA HAI -->
-                        <video id="factoryVideo" class="absolute inset-0 w-full h-full object-cover scale-[1.01]"
-                            autoplay muted loop playsinline poster="images/offset-poster.png"
-                            controlsList="nodownload noplaybackrate" disablePictureInPicture>
-                            <source src="videos/maqsood-faisal-all-services.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
-
-                        <!-- Optional Overlay Gradient for aesthetic -->
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-30">
-                        </div>
-                    </div>
-
-                    <!-- Floating Badge (Video ke upar) -->
-                    <div
-                        class="absolute -bottom-4 left-2 sm:-left-2 md:-bottom-6 md:-left-6 z-40 bg-white rounded-2xl p-3 sm:p-4 shadow-xl border border-gray-100 flex items-center gap-3 sm:gap-4 animate-bounce-slow">
-                        <div class="w-12 h-12 rounded-full bg-[#46B77B] flex items-center justify-center shadow-lg">
-                            <i class="fas fa-play text-white text-lg ml-1"></i>
-                        </div>
-                        <div>
-                            <p class="text-lg font-black text-[#0A0C12] leading-none">Factory Tour</p>
-                            <p class="text-[0.65rem] font-bold text-gray-400 uppercase tracking-widest mt-1">Watch Video
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
     <!-- ═══════════════ QUALITY SECTION ═══════════════ -->
     <section id="quality"
-        class="relative z-10 w-full py-20 md:py-28 bg-transparent overflow-hidden font-sans border-t border-gray-200/50 scroll-mt-24">
+        class="relative z-10 w-full py-20 md:py-28 bg-[#FAFBF9] overflow-hidden font-sans border-t border-gray-200/50 scroll-mt-24">
 
         <!-- Background Glows -->
         <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
@@ -575,6 +519,122 @@
                                     printing technology with creative packaging solutions to enhance product
                                     presentation, functionality, and brand identity.</p>
                             </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ VIDEO SECTION (AUTOPLAY & CLEAN) ═══════════════ -->
+    <section id="video-section"
+        class="relative z-10 w-full py-16 md:py-24 bg-transparent overflow-hidden font-sans border-t border-gray-200/50 scroll-mt-24">
+
+        <!-- Background Glows -->
+        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
+            <div
+                class="absolute top-1/2 left-0 w-[500px] h-[500px] bg-[#46B77B]/5 blur-[120px] rounded-full -translate-y-1/2">
+            </div>
+            <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#61CE70]/5 blur-[100px] rounded-full"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10">
+
+            <div class="flex flex-col min-[991px]:flex-row items-center gap-10 min-[991px]:gap-16">
+
+                <!-- Text Column (Left) -->
+                <div class="w-full min-[991px]:w-5/12 flex flex-col items-start">
+                    <div class="flex items-center gap-3 mb-5 md:mb-6">
+                        <span class="h-px w-10 bg-[#46B77B]"></span>
+                        <span class="text-[0.65rem] font-bold tracking-[0.3em] uppercase text-[#46B77B]">See Us In
+                            Action</span>
+                    </div>
+
+                    <!-- Heading -->
+                    <h2
+                        class="text-3xl sm:text-4xl md:text-5xl min-[991px]:text-[2rem] lg:text-[2.5rem] font-black text-[#0A0C12] leading-[1.15] tracking-[-0.02em] mb-6">
+                        Inside Our
+                        <span class="relative inline-block text-[#46B77B]">
+                            Production Floor.
+                            <svg class="absolute -bottom-2 left-0 w-full" height="7" viewBox="0 0 200 10"
+                                preserveAspectRatio="none" fill="none">
+                                <path d="M2 7C50 3 100 2 198 6" stroke="#46B77B" stroke-width="3"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-8 max-w-md">
+                        Take a virtual tour of our state-of-the-art printing and packaging facility. From high-speed
+                        offset printing to precise tissue conversion, see how we bring your brand to life with unmatched
+                        quality.
+                    </p>
+
+                    <!-- Key Points -->
+                    <div class="flex flex-col gap-4 mb-8">
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-[#46B77B]/10 flex items-center justify-center shrink-0">
+                                <i class="fas fa-check text-[#46B77B] text-xs"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-700">Advanced Machinery & Technology</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-[#46B77B]/10 flex items-center justify-center shrink-0">
+                                <i class="fas fa-check text-[#46B77B] text-xs"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-700">100% Quality Control</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-[#46B77B]/10 flex items-center justify-center shrink-0">
+                                <i class="fas fa-check text-[#46B77B] text-xs"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-700">Eco-Friendly Processes</span>
+                        </div>
+                    </div>
+
+                    <a href="contact.html"
+                        class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#0A0C12] text-white text-sm font-bold rounded-lg hover:bg-[#46B77B] transition-all shadow-md group">
+                        Visit Our Factory <i
+                            class="fas fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Video Column (Right) -->
+                <div class="w-full min-[991px]:w-7/12 relative">
+                    <!-- Decorative background elements -->
+                    <div
+                        class="absolute -inset-4 bg-gradient-to-tr from-[#46B77B]/20 to-transparent rounded-[2.5rem] blur-lg z-0">
+                    </div>
+
+                    <!-- Video Container -->
+                    <div
+                        class="relative z-10 rounded-[1.5rem] md:rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-15px_rgba(0,0,0,0.2)] border-4 md:border-8 border-white bg-[#0A0C12] group aspect-video relative">
+
+                        <!-- YAHAN VIDEO TAG LAGA HAI -->
+                        <video id="factoryVideo" class="absolute inset-0 w-full h-full object-cover scale-[1.01]"
+                            autoplay muted loop playsinline poster="images/offset-poster.png"
+                            controlsList="nodownload noplaybackrate" disablePictureInPicture>
+                            <source src="videos/maqsood-faisal-all-services.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                        <!-- Optional Overlay Gradient for aesthetic -->
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-30">
+                        </div>
+                    </div>
+
+                    <!-- Floating Badge (Video ke upar) -->
+                    <div
+                        class="absolute -bottom-4 left-2 sm:-left-2 md:-bottom-6 md:-left-6 z-40 bg-white rounded-2xl p-3 sm:p-4 shadow-xl border border-gray-100 flex items-center gap-3 sm:gap-4 animate-bounce-slow">
+                        <div class="w-12 h-12 rounded-full bg-[#46B77B] flex items-center justify-center shadow-lg">
+                            <i class="fas fa-play text-white text-lg ml-1"></i>
+                        </div>
+                        <div>
+                            <p class="text-lg font-black text-[#0A0C12] leading-none">Factory Tour</p>
+                            <p class="text-[0.65rem] font-bold text-gray-400 uppercase tracking-widest mt-1">Watch Video
+                            </p>
                         </div>
                     </div>
                 </div>
