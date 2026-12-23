@@ -32,19 +32,72 @@
     <div id="header-placeholder" class="contents"></div>
 
 
-    <!-- HERO SECTION (Clean Video, No Text Overlay) -->
-    <section id="home" class="hero-section relative z-10 w-full h-screen min-h-[600px] overflow-hidden">
+    <!-- HERO SECTION -->
+<section id="home" class="hero-section">
+    <div class="hero-video-wrapper">
+        <video id="dynamicVideo" autoplay muted playsinline loop preload="auto"
+            class="hero-video"
+            controlsList="nodownload noplaybackrate" disablePictureInPicture
+            poster="images/offset-poster.png">
+            <source src="videos/mfp-hero.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
 
-        <!-- Background Video -->
-        <div class="absolute inset-0 -z-10 bg-[#050806] overflow-hidden">
-            <video id="dynamicVideo" autoplay muted playsinline loop preload="auto"
-                class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
-                controlsList="nodownload noplaybackrate" disablePictureInPicture poster="images/offset-poster.png">
-                <source src="videos/mfp-hero.mp4" type="video/mp4">
-            </video>
-        </div>
+<style>
+/* Section reset */
+.hero-section {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    overflow: hidden;
+    background: #050806;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: block !important;
+}
 
-    </section>
+/* Wrapper: Video ki original ratio maintain hogi, bottom cut nahi hoga */
+.hero-video-wrapper {
+    position: relative;
+    width: 100%;
+    /* 16:9 ki jagah auto height taake video ka pura frame dikhe */
+    aspect-ratio: auto; 
+    overflow: hidden;
+    background: #050806;
+    line-height: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Video: Poori tarah fit, bottom/top kuch cut nahi */
+.hero-video {
+    width: 100% !important;
+    height: auto !important;       /* Height auto taake aspect ratio na toote */
+    max-height: 100vh;             /* Screen se bara na ho */
+    object-fit: contain;           /* Cover ki jagah contain: pura video dikhega */
+    object-position: center bottom !important; /* Bottom focus */
+    pointer-events: none;
+    display: block;
+    background: #050806;           /* Agar side mein khali jagah bache to black rahe */
+}
+
+/* Desktop (991px+) par bhi kuch cut nahi hoga */
+@media (min-width: 991px) {
+    .hero-video-wrapper {
+        aspect-ratio: auto;
+        max-height: 100vh;
+    }
+    .hero-video {
+        height: auto !important;
+        max-height: 100vh;
+        object-fit: contain;
+    }
+}
+</style>
 
     <!-- ═══════════════ SERVICES SHOWCASE SECTION ═══════════════ -->
     <section id="services-showcase">
