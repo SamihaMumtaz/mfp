@@ -59,12 +59,11 @@
     display: block !important;
 }
 
-/* Wrapper: Video ki original ratio maintain hogi, bottom cut nahi hoga */
+/* Wrapper: Video ka pura frame dikhega, kuch cut nahi hoga */
 .hero-video-wrapper {
     position: relative;
     width: 100%;
-    /* 16:9 ki jagah auto height taake video ka pura frame dikhe */
-    aspect-ratio: auto; 
+    aspect-ratio: auto;       /* Koi fixed ratio force nahi */
     overflow: hidden;
     background: #050806;
     line-height: 0;
@@ -73,30 +72,19 @@
     align-items: center;
 }
 
-/* Video: Poori tarah fit, bottom/top kuch cut nahi */
+/* Video: 100% width, auto height (original ratio) -> logo/text kabhi cut nahi */
 .hero-video {
     width: 100% !important;
-    height: auto !important;       /* Height auto taake aspect ratio na toote */
-    max-height: 100vh;             /* Screen se bara na ho */
-    object-fit: contain;           /* Cover ki jagah contain: pura video dikhega */
-    object-position: center bottom !important; /* Bottom focus */
+    height: auto !important;  /* Max-height hata diya taake crop na ho */
+    max-height: none !important; 
+    object-fit: contain !important; /* Pura video frame fit */
+    object-position: center center !important;
     pointer-events: none;
     display: block;
-    background: #050806;           /* Agar side mein khali jagah bache to black rahe */
+    background: #050806;
 }
 
-/* Desktop (991px+) par bhi kuch cut nahi hoga */
-@media (min-width: 991px) {
-    .hero-video-wrapper {
-        aspect-ratio: auto;
-        max-height: 100vh;
-    }
-    .hero-video {
-        height: auto !important;
-        max-height: 100vh;
-        object-fit: contain;
-    }
-}
+/* Media query bhi hata diya taake 991px+ par bhi same pura frame dikhe */
 </style>
 
     <!-- ═══════════════ SERVICES SHOWCASE SECTION ═══════════════ -->
